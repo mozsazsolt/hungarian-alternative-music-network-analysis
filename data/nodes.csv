@@ -1,0 +1,1370 @@
+id,name,nb_fan,nb_album,depth,is_seed,genre,hu_lang,hu_neighbour_frac,is_hu
+2177,Quimby,45993,26,0,True,Alternatív,0.77,1.0,True
+2668,Kispál és a Borz,20920,27,0,True,Alternatív,0.85,1.0,True
+8110,Kiscsillag,11582,18,0,True,Alternatív,0.79,1.0,True
+2178,HIPERKARMA,7788,34,0,True,Alternatív,0.54,1.0,True
+549,Heaven Street Seven,6774,17,0,True,Pop,0.33,1.0,True
+1288482,Péterfy Bori & Love Band,16312,20,0,True,Alternatív,0.81,1.0,True
+15793,Vad Fruttik,15509,15,0,True,Alternatív,0.56,1.0,True
+3142791,Esti Kornél,4808,18,0,True,Alternatív,0.79,1.0,True
+11295390,Platon Karataev,651,26,0,True,Alternatív,0.46,0.0,True
+7163076,Elefánt,3481,15,0,True,Alternatív,0.56,1.0,True
+7248342,Margaret Island,6444,29,0,True,Pop,0.65,1.0,True
+5685622,Middlemist Red,8522,9,0,True,Rock,0.0,0.0,True
+7853914,Lóci Játszik,1275,40,0,True,Pop,0.62,1.0,True
+4405235,Konyha,2067,28,0,True,Alternatív,0.69,1.0,True
+5552522,Bagossy Brothers Company,9829,34,0,True,Alternatív,0.81,1.0,True
+51645022,Carson Coma,2238,35,0,True,Alternatív,0.65,1.0,True
+5367043,Blahalouisiana,2819,40,0,True,Alternatív,0.85,1.0,True
+4341869,Ivan & the Parazol,6398,34,0,True,Alternatív,0.38,1.0,True
+5301408,Mary Popkids,3299,10,0,True,Alternatív,0.0,0.0,True
+8795590,Belau,523,33,0,True,Elektronikus zene,0.04,0.0,True
+6206150,Galaxisok,99,16,0,True,Alternatív,0.88,1.0,True
+4305,30Y,21775,26,0,True,Alternatív,0.69,1.0,True
+10923014,Csaknekedkislány,1182,11,0,True,Alternatív,0.75,1.0,True
+6053552,Kaukázus,2212,24,0,True,Alternatív,0.76,1.0,True
+1664855,Óriás,1376,23,0,True,Alternatív,0.38,0.0,True
+1514313,Anna and the Barbies,7597,25,0,True,Alternatív,0.65,1.0,True
+296938,Magashegyi Underground,9354,21,0,True,Alternatív,0.82,1.0,True
+1514319,Intim Torna Illegál,13529,18,0,True,Alternatív,0.89,1.0,True
+4768140,The Biebers,2325,47,0,True,Pop,0.46,1.0,True
+7024335,Fran Palermo,1580,11,0,True,Rock,0.0,0.05,True
+55446702,Analog Balaton,488,5,0,True,Alternatív,0.5,1.0,True
+3492,Pál Utcai Fiúk,3224,24,0,True,Alternatív,0.8,1.0,True
+101,Bëlga,16860,37,1,False,Rap/Hip Hop,0.5,1.0,True
+3142821,Szabó Balázs Bandája,11194,12,1,False,Alternatív,0.85,1.0,True
+4602807,Punnany Massif,60196,22,1,False,Rap/Hip Hop,0.52,1.0,True
+3994451,Csík zenekar,23504,17,1,False,Folk,0.89,1.0,True
+5220784,HoneyBeast,17960,35,1,False,Pop,0.69,1.0,True
+270227,Fish!,5146,29,1,False,Rock,0.77,1.0,True
+5373159,Zaporozsec,3305,26,1,False,Pop,0.73,1.0,True
+1147790,ISLAND,3185,20,1,False,Alternatív,0.0,0.0,False
+65872,Sea Wolf,9259,15,1,False,Alternatív,0.0,0.0,False
+2078411,Milo Greene,9251,24,1,False,Alternatív,0.0,0.0,False
+165324,Night Flight,1407,13,1,False,Alternatív,0.0,0.0,False
+12191856,The Howl & The Hum,1132,33,1,False,Alternatív,0.0,0.0,False
+4063454,Wake Owl,2651,5,1,False,Alternatív,0.0,0.0,False
+9892240,Wolfie's Just Fine,1119,11,1,False,Alternatív,0.0,0.0,False
+12453890,Richy Mitch & The Coal Miners,5349,26,1,False,Folk,0.0,0.0,False
+5824574,Winterbourne,2091,12,1,False,Alternatív,0.0,0.0,False
+7268444,Cold Weather Company,486,41,1,False,Folk,0.0,0.0,False
+406320,Dry The River,13449,11,1,False,Alternatív,0.0,0.0,False
+390396,Sarah Jaffe,11109,20,1,False,Alternatív,0.0,0.0,False
+805138,Jordan Klassen,780,32,1,False,Alternatív,0.0,0.0,False
+11086282,Little Quirks,536,25,1,False,Alternatív,0.0,0.0,False
+4956116,Little May,2782,4,1,False,Alternatív,0.0,0.0,False
+4809651,David Keenan,1007,46,1,False,Alternatív,0.0,0.0,False
+372423,Wild Child,7744,52,1,False,Alternatív,0.0,0.0,False
+11018426,Tuvaband,665,38,1,False,Pop,0.0,0.0,False
+9984200,Long Tall Jefferson,288,29,1,False,Pop,0.0,0.0,False
+441562,Mimicking Birds,946,12,1,False,Alternatív,0.0,0.0,False
+223452595,Wavy,101,16,1,False,Alternatív,0.18,1.0,True
+186149107,cserihanna,146,13,1,False,Pop,0.86,1.0,True
+13352077,Ricsárdgír,452,9,1,False,Alternatív,0.5,1.0,True
+1467225,Bohemian Betyars,4368,24,1,False,Alternatív,0.44,0.95,True
+6076436,Kollár-Klemencz László,282,10,1,False,Klasszikus,0.82,1.0,True
+150444532,Paulina,573,22,1,False,Pop,0.61,1.0,True
+676029,Molnár Ferenc Caramel,45223,24,1,False,Pop,0.88,1.0,True
+8787040,ByeAlex és a Slepp,11220,52,1,False,Pop,0.65,1.0,True
+11800683,Follow The Flow,13780,34,1,False,Pop,0.81,1.0,True
+7152824,Kávészünet,3621,37,1,False,Pop,0.65,1.0,True
+5380757,Halott Pénz,70963,46,1,False,Pop,0.81,1.0,True
+14512,Magna Cum Laude,11799,29,1,False,Pop,0.62,1.0,True
+266125,Rácz Gergõ,6149,46,1,False,Pop,0.73,1.0,True
+1200828,SoulWave,2313,103,1,False,Pop,0.12,1.0,True
+7321894,Wellhello,392,11,1,False,Pop,0.75,1.0,True
+5550582,Red Bull Pilvaker,2770,20,1,False,Rap/Hip Hop,0.81,1.0,True
+281118,Majka,50650,42,1,False,Rap/Hip Hop,0.62,1.0,True
+6756977,Random Trip,343,19,1,False,Pop,0.45,1.0,True
+5540849,Horváth Tamás,39463,63,1,False,Pop,0.69,1.0,True
+259138,Black Box Revelation,18620,30,1,False,Rock,0.0,0.0,False
+4826753,The Red Goes Black,2797,7,1,False,Rock,0.0,0.0,False
+821109,Hanni El Khatib,38504,16,1,False,Alternatív,0.0,0.0,False
+66026,The Legendary Tigerman,8899,10,1,False,Elektronikus zene,0.09,0.0,False
+4719,Archie Bronson Outfit,6582,13,1,False,Alternatív,0.0,0.05,False
+882121,Parlor Snakes,2115,8,1,False,Rock,0.0,0.0,False
+6393,Sons and Daughters,1988,15,1,False,Alternatív,0.0,0.0,False
+399285,The Pack A.D.,4168,21,1,False,Alternatív,0.0,0.0,False
+1315,Black Rebel Motorcycle Club,95999,21,1,False,Rock,0.0,0.0,False
+4313833,The Animen,18274,8,1,False,Alternatív,0.0,0.0,False
+8233,22-20s,5371,10,1,False,Pop,0.0,0.05,False
+260889,The Dead Weather,88871,13,1,False,Alternatív,0.0,0.0,False
+3891,Hushpuppies,12803,7,1,False,Alternatív,0.0,0.0,False
+298956,Eugene McGuinness,5852,20,1,False,Alternatív,0.0,0.0,False
+7660944,Seratones,1311,12,1,False,Alternatív,0.0,0.0,False
+4041028,Palma Violets,16572,8,1,False,Alternatív,0.0,0.0,False
+6037684,Ron Gallo,3129,45,1,False,Alternatív,0.0,0.0,False
+2018,The Greenhornes,6641,9,1,False,Rock,0.0,0.0,False
+4426,Black Mountain,16885,19,1,False,Alternatív,0.0,0.0,False
+254000,Band Of Skulls,45913,24,1,False,Alternatív,0.04,0.0,False
+242831,Budapest Bár,10822,15,1,False,Pop,0.81,1.0,True
+2412,Republic,33625,53,1,False,Rock,0.77,1.0,True
+12116,Rúzsa Magdolna,42613,36,1,False,Pop,0.77,1.0,True
+1508963,Fenyo Miklós,1605,30,1,False,Pop,0.69,1.0,True
+3731,Animal Cannibals,9365,63,1,False,Rap/Hip Hop,0.65,1.0,True
+1481181,Zséda,5198,37,1,False,Pop,0.88,1.0,True
+1515641,Dolly Roll,1117,14,1,False,Pop,0.67,1.0,True
+3470,Nox,7890,11,1,False,Pop,0.67,1.0,True
+242763,Bon-Bon,302,40,1,False,Pop,0.27,1.0,True
+1678972,Radics Gigi,11518,59,1,False,Pop,0.73,1.0,True
+1361396,Kökény Attila,2711,23,1,False,Pop,0.79,1.0,True
+84943272,Crystal,124,13,1,False,Pop,0.71,1.0,True
+957121,Demjén Ferenc,4819,24,1,False,Pop,0.88,1.0,True
+296839,Kowalsky Meg a Vega,39776,41,1,False,Pop,0.73,1.0,True
+64484322,4s Street,478,38,1,False,Alternatív,0.81,1.0,True
+4102741,ByeAlex,12250,13,1,False,Pop,0.57,1.0,True
+7032,Ákos,35662,121,1,False,Pop,0.62,1.0,True
+187964217,DÁNIELFY,202,36,1,False,Pop,0.73,1.0,True
+5046185,Kelemen Kabátban,10600,38,1,False,Pop,0.88,1.0,True
+174411147,laurie.,57,12,1,False,Pop,0.54,1.0,True
+62356152,Dzsúdló,2935,33,1,False,Pop,0.58,1.0,True
+13879063,Krúbi,4314,14,1,False,Rap/Hip Hop,0.8,1.0,True
+177439677,Mehringer,319,21,1,False,Pop,0.64,1.0,True
+89543462,bongor,359,20,1,False,Rap/Hip Hop,0.62,1.0,True
+118116052,Máklikőr,69,7,1,False,Alternatív,0.75,1.0,True
+253759,Jason Reeves,4793,59,1,False,Rock,0.0,0.0,False
+2955541,Jason Chen,6958,247,1,False,Pop,0.0,0.0,False
+329863,Lea Michele,42944,11,1,False,Pop,0.0,0.0,False
+996589,Christina Perri,884326,37,1,False,Pop,0.0,0.0,False
+10688481,Cristóvam,278,27,1,False,Folk,0.08,0.0,False
+2706151,GMPresents,116,3,1,False,Pop,0.0,0.0,False
+52214612,Lil Flop,31,2,1,False,Rap/Hip Hop,0.0,0.0,False
+347215,Cal,134,187,1,False,Alternatív,0.0,0.0,False
+4523,James Morrison,363516,51,1,False,Jazz,0.0,0.0,False
+14894,Colbie Caillat,667503,41,1,False,Pop,0.0,0.0,False
+2831281,Josh Kumra,1823,5,1,False,Pop,0.0,0.0,False
+7009017,Kim Lírio,10226,18,1,False,Pop,0.21,0.0,False
+1003281,Julia Sheer,19689,47,1,False,Pop,0.0,0.0,False
+387857,Joe Brooks,21737,10,1,False,Pop,0.0,0.0,False
+53241632,Putri Ariani,1430,38,1,False,Pop,0.0,0.0,False
+883664,Tropics,3278,35,1,False,Elektronikus zene,0.0,0.0,False
+1258277,Sohn,56107,25,1,False,Alternatív,0.0,0.0,False
+4543684,Fyfe,10303,38,1,False,Alternatív,0.0,0.0,False
+5509301,Låpsley,17983,35,1,False,Elektronikus zene,0.0,0.0,False
+7798788,Vök,7119,18,1,False,Elektronikus zene,0.16,0.0,False
+5489142,Hydrogen Sea,3453,24,1,False,Pop,0.0,0.0,False
+3050681,Stumbleine,7825,28,1,False,Elektronikus zene,0.0,0.0,False
+1052606,Submotion Orchestra,9473,29,1,False,Elektronikus zene,0.0,0.0,False
+183976,Jamie Woon,41969,14,1,False,Alternatív,0.0,0.0,False
+5539489,Kate Miller,1414,9,1,False,Elektronikus zene,0.1,0.0,False
+4683732,Yates,492,45,1,False,Alternatív,0.04,0.0,False
+5054794,Emilie Nicolas,3736,26,1,False,Pop,0.0,0.0,False
+4392754,Apes & Horses,3331,2,1,False,Alternatív,0.0,0.0,False
+5547,Milosh,2809,15,1,False,Elektronikus zene,0.0,0.0,False
+4520242,Konoba,3695,16,1,False,Pop,0.0,0.0,False
+4803525,mïus,2355,26,1,False,Elektronikus zene,0.15,0.0,False
+1424723,Deptford Goth,6553,14,1,False,Alternatív,0.0,0.0,False
+1352068,Saint Michel,6758,13,1,False,Elektronikus zene,0.0,0.0,False
+9012696,Astre,1564,12,1,False,Elektronikus zene,0.0,0.0,False
+5244571,Mtns,971,11,1,False,Alternatív,0.0,0.0,False
+74235492,Duckshell,139,14,1,False,Alternatív,0.53,1.0,True
+67548,Sub Bass Monster,3346,5,1,False,Rap/Hip Hop,0.33,1.0,True
+5337158,New Level Empire,3729,43,1,False,Pop,0.69,1.0,True
+5135957,Lotfi Begi,6163,31,1,False,Pop,0.65,1.0,True
+324700,Deniz,16968,136,1,False,Rap/Hip Hop,0.23,1.0,True
+1066094,Wellhello,47791,40,1,False,Pop,0.42,1.0,True
+558266,Király Viktor,22218,60,1,False,Pop,0.35,1.0,True
+537655,SuperStereo,1347,42,1,False,Pop,0.5,1.0,True
+7637470,Valmar,3985,79,1,False,Pop,0.31,1.0,True
+49524532,DR BRS,4033,31,1,False,Pop,0.69,1.0,True
+404878262,Freddie,51,21,1,False,Pop,0.55,1.0,True
+8204156,Easy Giant,519,15,1,False,Pop,0.0,0.0,False
+7128643,Chelou,10585,31,1,False,Alternatív,0.0,0.0,False
+5617210,Cari Cari,5153,12,1,False,Alternatív,0.0,0.0,False
+4040370,Cayucas,2884,22,1,False,Alternatív,0.0,0.0,False
+8387,Peter Bjorn and John,64797,44,1,False,Alternatív,0.0,0.0,False
+5150842,Say Yes Dog,4011,11,1,False,Alternatív,0.0,0.0,False
+5300080,D.D Dumbo,1629,4,1,False,Alternatív,0.0,0.0,False
+4523415,Al Pride,462,16,1,False,Alternatív,0.0,0.0,False
+14647637,DRAMAS,291,18,1,False,Elektronikus zene,0.0,0.0,False
+4035663,Misun,1882,14,1,False,Pop,0.0,0.0,False
+4346984,Only Real,5350,11,1,False,Alternatív,0.0,0.0,False
+5578555,Methyl Ethel,2955,21,1,False,Alternatív,0.0,0.0,False
+7876248,The Slow Sliders,1205,3,1,False,Alternatív,0.0,0.0,False
+4807895,The Ruminaters,244,9,1,False,Alternatív,0.0,0.0,False
+9500632,The Undercover Dream Lovers,1354,47,1,False,Alternatív,0.0,0.0,False
+315899,Darwin Deez,18089,23,1,False,Alternatív,0.0,0.0,False
+413781,Quilt,2496,7,1,False,Alternatív,0.0,0.0,False
+8997936,Brooks Nielsen,465,26,1,False,Alternatív,0.0,0.0,False
+2942181,The Vernons,497,21,1,False,Rock,0.0,0.0,False
+226537715,BALKAN VIP,91,17,1,False,Pop,0.56,1.0,True
+69681052,Imago Mundi,90,20,1,False,Alternatív,0.33,1.0,True
+80234972,Beton.Hofi,2035,25,1,False,Rap/Hip Hop,0.35,1.0,True
+320182,Bill Gyula Deák,5789,8,1,False,Rock,1.0,1.0,True
+2988711,Locomotiv GT,1398,15,1,False,Klasszikus,0.38,1.0,True
+293519,Zorán,3549,69,2,False,Pop,0.85,1.0,True
+8994,Hobo Blues Band,3069,10,2,False,Rock,0.73,1.0,True
+292212,Rúzsa Magdi,2284,7,2,False,Pop,0.88,1.0,True
+65472,Edda Mûvek,16381,32,2,False,Rock,0.69,1.0,True
+181127,Palace,13247,48,2,False,Alternatív,0.0,0.0,False
+203706,Bombay Bicycle Club,152368,35,2,False,Alternatív,0.0,0.0,False
+5001429,Holy Holy,1534,30,2,False,Alternatív,0.0,0.0,False
+1059333,Half Moon Run,50114,26,2,False,Alternatív,0.0,0.0,False
+296564,Local Natives,49238,40,2,False,Alternatív,0.0,0.0,False
+429872,Boy & Bear,20259,39,2,False,Alternatív,0.0,0.0,False
+1435846,The Palms,4359,38,2,False,Alternatív,0.0,0.0,False
+10796944,Didirri,538,27,2,False,Alternatív,0.0,0.0,False
+8534740,Ten Fé,2316,39,2,False,Alternatív,0.04,0.0,False
+9420182,Lewis Del Mar,6162,15,2,False,Alternatív,0.0,0.0,False
+339211,Broken Bells,64933,19,2,False,Alternatív,0.0,0.0,False
+392745,The Dig,1414,13,2,False,Alternatív,0.0,0.0,False
+5552327,#1 Dads,760,8,2,False,Alternatív,0.0,0.0,False
+264476,Dizzy,1675,20,2,False,Alternatív,0.0,0.0,False
+14802673,Jaguar Sun,1032,31,2,False,Alternatív,0.0,0.0,False
+10984250,Lo Moon,2049,16,2,False,Alternatív,0.0,0.0,False
+1052390,Snowmine,6267,5,2,False,Rock,0.0,0.0,False
+1065098,The Head And The Heart,46070,42,2,False,Alternatív,0.0,0.0,False
+13613,Radical Face,56074,23,2,False,Folk,0.0,0.0,False
+97599,Dan Mangan,6984,50,2,False,Alternatív,0.0,0.0,False
+1346,Cloud Cult,3157,17,2,False,Alternatív,0.0,0.0,False
+887565,Lord Huron,122816,25,2,False,Alternatív,0.0,0.0,False
+1126638,Little Green Cars,6554,8,2,False,Alternatív,0.0,0.0,False
+466749,Blind Pilot,11634,7,2,False,Alternatív,0.0,0.0,False
+514285,Margot and The Nuclear So & So's,1866,1,2,False,Alternatív,0.0,0.0,False
+1374642,Kishi Bashi,12572,44,2,False,Alternatív,0.0,0.0,False
+2071,The Decemberists,47574,38,2,False,Alternatív,0.0,0.0,False
+14588,Seabear,8758,20,2,False,Alternatív,0.0,0.0,False
+4025470,Benjamin Gibbard,3015,18,2,False,Alternatív,0.0,0.0,False
+4710512,San Fermin,4378,38,2,False,Alternatív,0.0,0.0,False
+14025757,Typhoon,502,22,2,False,Alternatív,0.0,0.0,False
+507442,Hey Rosetta!,4584,10,2,False,Alternatív,0.0,0.0,False
+288362,Margot & the Nuclear So and So's,2086,41,2,False,Ismeretlen,0.0,0.0,False
+5924,The Weepies,12790,8,2,False,Folk,0.0,0.0,False
+472319,Darlingside,1713,31,2,False,Folk,0.0,0.0,False
+5606704,The Beach,1066,33,2,False,Pop,0.0,0.0,False
+5398990,Racing Glaciers,3893,10,2,False,Alternatív,0.0,0.0,False
+389827,Family of the Year,57764,14,2,False,Alternatív,0.0,0.0,False
+793724,The Lighthouse and the Whaler,6854,49,2,False,Alternatív,0.0,0.0,False
+4372,Rogue Wave,10361,23,2,False,Alternatív,0.0,0.0,False
+445676,To Kill a King,4654,41,2,False,Alternatív,0.0,0.0,False
+78921,Josh Pyke,3710,43,2,False,Pop,0.0,0.0,False
+3634891,Hudson Taylor,12067,28,2,False,Folk,0.0,0.0,False
+9346570,Isaac Gracie,6063,22,2,False,Alternatív,0.0,0.0,False
+652832,Benjamin Francis Leftwich,25682,34,2,False,Alternatív,0.0,0.0,False
+4850202,All The Luck In The World,4421,17,2,False,Folk,0.0,0.0,False
+11244366,Jade Bird,13904,21,2,False,Alternatív,0.0,0.0,False
+4543,Gemma Hayes,7414,29,2,False,Ismeretlen,0.0,0.0,False
+890665,High Highs,6565,4,2,False,Alternatív,0.0,0.0,False
+406204,Matt Corby,35181,30,2,False,Alternatív,0.0,0.0,False
+394840,Lucius,9610,35,2,False,Alternatív,0.0,0.0,False
+469470,Bahamas,15157,18,2,False,Alternatív,0.0,0.0,False
+60294,Phosphorescent,18331,29,2,False,Alternatív,0.0,0.0,False
+133131,The Boxer Rebellion,21104,34,2,False,Alternatív,0.0,0.0,False
+57330,Flyte,3390,20,2,False,Alternatív,0.0,0.0,False
+384039,Villagers,28060,38,2,False,Alternatív,0.0,0.0,False
+10246628,Fenne Lily,5646,21,2,False,Alternatív,0.0,0.0,False
+412099,Lucy Rose,30970,41,2,False,Alternatív,0.0,0.0,False
+1045826,Valley Maker,1779,10,2,False,Alternatív,0.0,0.0,False
+5845869,Júníus Meyvant,5126,15,2,False,Alternatív,0.19,0.0,False
+7777872,Big Red Machine,5233,5,2,False,Alternatív,0.0,0.0,False
+402974,Strand of Oaks,3060,29,2,False,Alternatív,0.0,0.0,False
+5494427,Gang of Youths,10976,31,2,False,Alternatív,0.0,0.0,False
+392698,Young the Giant,76520,36,2,False,Alternatív,0.0,0.0,False
+483428,Grouplove,95195,75,2,False,Alternatív,0.0,0.0,False
+13997871,Another Sky,1157,32,2,False,Alternatív,0.0,0.0,False
+11551583,Middle Kids,2535,25,2,False,Alternatív,0.0,0.0,False
+50128832,Somebody's Child,1224,15,2,False,Alternatív,0.0,0.0,False
+10163318,whenyoung,599,22,2,False,Alternatív,0.0,0.0,False
+1581786,Of Monsters And Men,562611,21,2,False,Alternatív,0.09,0.0,False
+224751295,The Night Café,451,13,2,False,Alternatív,0.07,0.0,False
+5542870,Sundara Karma,9659,18,2,False,Alternatív,0.0,0.0,False
+1624739,Pale Seas,1086,7,2,False,Alternatív,0.0,0.0,False
+173740,Manchester Orchestra,43402,59,2,False,Alternatív,0.0,0.0,False
+3850361,Sorcha Richardson,1670,38,2,False,Alternatív,0.0,0.0,False
+355098,Howard,478,18,2,False,Rock,0.0,0.0,False
+1038163,Matthew and the Atlas,11536,21,2,False,Alternatív,0.0,0.0,False
+288324,King Charles,13832,17,2,False,Alternatív,0.0,0.0,False
+5372860,Conner Youngblood,1757,19,2,False,Alternatív,0.0,0.0,False
+411817,Husky,10130,13,2,False,Alternatív,0.0,0.0,False
+645027,I am Oak,5570,28,2,False,Alternatív,0.0,0.0,False
+8212728,Ezra Bell,504,30,2,False,Alternatív,0.0,0.0,False
+7720350,Susto,580,17,2,False,Alternatív,0.06,0.0,False
+5512835,Rainbow Kitten Surprise,31042,37,2,False,Alternatív,0.0,0.0,False
+5222639,Run River North,2038,29,2,False,Alternatív,0.0,0.0,False
+10483769,Birdtalker,1410,33,2,False,Rock,0.0,0.0,False
+8394392,Koethe,1040,68,2,False,Alternatív,0.0,0.0,False
+4979421,Covey,245,23,2,False,Alternatív,0.0,0.0,False
+1649925,Amarante,1370,51,2,False,Alternatív,0.04,0.0,False
+5085325,Grizfolk,2603,28,2,False,Alternatív,0.0,0.0,False
+334338111,MyKey,302,22,2,False,Ismeretlen,0.0,0.0,False
+10525685,Matt Maeson,13901,56,2,False,Alternatív,0.0,0.0,False
+465865,Bronze Radio Return,2546,29,2,False,Alternatív,0.0,0.0,False
+11138642,Mt. Joy,6157,35,2,False,Alternatív,0.0,0.0,False
+9220998,John Vincent III,1555,14,2,False,Alternatív,0.0,0.0,False
+13854395,Ethan Regan,429,39,2,False,Alternatív,0.0,0.0,False
+3665351,Briston Maroney,4526,44,2,False,Alternatív,0.0,0.0,False
+82196522,Logan Bowden,387,26,2,False,Folk,0.0,0.0,False
+10358146,Wilderado,1569,32,2,False,Alternatív,0.0,0.0,False
+1601461,River Whyless,1139,23,2,False,Folk,0.04,0.0,False
+12593044,Lost Mary,40,16,2,False,Folk,0.0,0.0,False
+11950575,Adam Melchor,1738,38,2,False,Ismeretlen,0.0,0.0,False
+11218214,Caamp,10288,30,2,False,Alternatív,0.0,0.0,False
+81451822,Sumbuck,425,15,2,False,Folk,0.0,0.0,False
+398727,Gregory Alan Isakov,42774,13,2,False,Folk,0.0,0.0,False
+1092125,The Paper Kites,42568,31,2,False,Alternatív,0.0,0.0,False
+91626632,Ethan Tasch,347,26,2,False,Alternatív,0.0,0.0,False
+13485799,Oliver Hazard,590,37,2,False,Alternatív,0.04,0.0,False
+471726,Rayland Baxter,3161,24,2,False,Alternatív,0.0,0.0,False
+135134782,Logan and Isabel,244,9,2,False,Folk,0.0,0.0,False
+51408962,Mon Rovîa,10651,48,2,False,Folk,0.0,0.0,False
+9914860,Yoke Lore,4643,48,2,False,Alternatív,0.0,0.0,False
+853405,Tall Heights,3086,45,2,False,Folk,0.04,0.0,False
+5412382,Layup,1030,103,2,False,Alternatív,0.0,0.0,False
+4412823,The Hunts,1258,15,2,False,Alternatív,0.0,0.0,False
+4538697,Woodlock,1771,22,2,False,Alternatív,0.0,0.0,False
+13541985,KAWALA,1893,30,2,False,Alternatív,0.0,0.0,False
+4517385,George Taylor,349,31,2,False,Alternatív,0.0,0.0,False
+5295590,Ziggy Alberts,9554,67,2,False,Folk,0.0,0.0,False
+3722281,Houndmouth,5881,14,2,False,Alternatív,0.0,0.0,False
+1546181,The Dreggs,803,31,2,False,Alternatív,0.0,0.0,False
+7921504,Graeme James,871,31,2,False,Alternatív,0.0,0.0,False
+402787,Good Old War,2394,17,2,False,Alternatív,0.0,0.0,False
+5739072,The National Parks,1434,60,2,False,Alternatív,0.0,0.0,False
+9583588,Penny & Sparrow,786,27,2,False,Folk,0.0,0.0,False
+10747724,Henry Jamison,1514,24,2,False,Alternatív,0.0,0.0,False
+426135,Matt Hartke,442,38,2,False,Folk,0.0,0.0,False
+94439252,Evergreen,96,12,2,False,Alternatív,0.0,0.0,False
+4726427,Firewoodisland,528,20,2,False,Pop,0.0,0.0,False
+10279664,Joel Porter,217,14,2,False,Alternatív,0.0,0.0,False
+1166888,family and friends,519,15,2,False,Alternatív,0.0,0.0,False
+393885,Tyler Lyle,222,14,2,False,Ismeretlen,0.0,0.0,False
+255071,Ivan & Alyosha,1262,24,2,False,Alternatív,0.0,0.0,False
+181770,Wye Oak,15175,22,2,False,Rock,0.0,0.0,False
+6089,Band of Horses,179299,21,2,False,Alternatív,0.0,0.0,False
+75628,Noah And The Whale,61815,9,2,False,Alternatív,0.0,0.0,False
+2195111,Fossil Collective,5292,6,2,False,Alternatív,0.0,0.0,False
+1690336,Bear's Den,33141,26,2,False,Alternatív,0.0,0.0,False
+191561,The Middle East,8763,6,2,False,Alternatív,0.0,0.0,False
+13882,Basia Bulat,6111,20,2,False,Alternatív,0.0,0.0,False
+317754,Isbells,7466,22,2,False,Alternatív,0.0,0.0,False
+450867,Soak,6999,20,2,False,Alternatív,0.0,0.0,False
+4632725,Alice Boman,3611,35,2,False,Alternatív,0.0,0.0,False
+4771482,Jesse marchant,2170,14,2,False,Alternatív,0.0,0.0,False
+206877,Lisa Hannigan,28661,21,2,False,Alternatív,0.0,0.0,False
+561031,Susanne Sundfør,21498,34,2,False,Alternatív,0.08,0.0,False
+6937983,Charlie Cunningham,10445,9,2,False,Alternatív,0.0,0.0,False
+339475,Paul Thomas Saunders,3657,14,2,False,Alternatív,0.0,0.0,False
+158955,Lisa Mitchell,14049,20,2,False,Pop,0.0,0.0,False
+2770,Damien Jurado,33551,35,2,False,Alternatív,0.0,0.0,False
+1234764,The Slow Show,4669,29,2,False,Alternatív,0.04,0.0,False
+555091,S. Carey,7849,19,2,False,Alternatív,0.0,0.0,False
+415456,Moddi,7007,49,2,False,Ismeretlen,0.0,0.0,False
+9530154,Diamond Thug,905,25,2,False,Alternatív,0.0,0.0,False
+4235507,Malky,20365,27,2,False,Rap/Hip Hop,0.0,0.0,False
+470663,Missincat,1078,23,2,False,Pop,0.0,0.0,False
+4877363,The Melodic,907,12,2,False,Afrikai zene,0.0,0.0,False
+223942905,Luwten,124,15,2,False,Alternatív,0.0,0.0,False
+12372994,A Blaze of Feather,954,27,2,False,Alternatív,0.0,0.0,False
+4912850,Charity Children,1224,11,2,False,Alternatív,0.0,0.0,False
+3122041,Hurricane Love,3766,4,2,False,Pop,0.0,0.0,False
+998425,Stu Larsen,6266,41,2,False,Folk,0.0,0.0,False
+806689,Kim Churchill,3655,38,2,False,Folk,0.0,0.0,False
+4102175,The Franklin Electric,3835,64,2,False,Rock,0.0,0.0,False
+4407924,Wesley Schultz,676,9,2,False,Folk,0.0,0.0,False
+211425,Mick Flannery,2993,36,2,False,Rock,0.0,0.0,False
+4506993,Sons Of The East,18650,30,2,False,Alternatív,0.0,0.0,False
+5068595,Ezra Vine,1210,2,2,False,Alternatív,0.0,0.0,False
+5430837,AHI,737,30,2,False,Folk,0.04,0.0,False
+11072056,Folk Road Show,959,11,2,False,Folk,0.0,0.0,False
+5251242,Reuben And The Dark,2784,51,2,False,Alternatív,0.0,0.0,False
+170212,Greg Laswell,17426,11,2,False,Rock,0.0,0.0,False
+4546089,Lily & Madeleine,8495,28,2,False,Alternatív,0.0,0.0,False
+1671410,Adna,8748,36,2,False,Pop,0.0,0.0,False
+4086166,Luke Sital-Singh,14189,73,2,False,Alternatív,0.0,0.0,False
+4973893,Cloves,6793,11,2,False,Alternatív,0.0,0.0,False
+4501505,Josh Record,76500,8,2,False,Alternatív,0.0,0.0,False
+5135555,Down Like Silver,1324,5,2,False,Folk,0.0,0.0,False
+5436386,Liza Anne,1824,22,2,False,Alternatív,0.0,0.0,False
+616807,Donovan Woods,2659,35,2,False,Folk,0.0,0.0,False
+1360561,The Staves,21513,46,2,False,Alternatív,0.0,0.0,False
+9041882,Old Sea Brigade,2912,56,2,False,Alternatív,0.0,0.0,False
+983534,Beta Radio,2285,18,2,False,Folk,0.0,0.0,False
+4632918,Austin Basham,769,6,2,False,Rock,0.0,0.0,False
+1608997,The Ballroom Thieves,1432,23,2,False,Folk,0.0,0.0,False
+563499,Molly Parden,438,45,2,False,Rock,0.0,0.0,False
+121860,Langhorne Slim,4067,30,2,False,Alternatív,0.0,0.0,False
+4524585,Phox,2094,3,2,False,Alternatív,0.0,0.0,False
+803982,The Wild Reeds,1480,13,2,False,Alternatív,0.0,0.0,False
+10666,Mason Jennings,6111,38,2,False,Alternatív,0.0,0.0,False
+248102,Edward Sharpe & The Magnetic Zeros,95783,11,2,False,Alternatív,0.0,0.0,False
+1069159,Jon and Roy,4330,15,2,False,Folk,0.0,0.0,False
+9208946,Blanco White,10042,29,2,False,Folk,0.08,0.0,False
+1662384,Sin Fang,5241,96,2,False,Filmek/Játékok,0.12,0.0,False
+4084383,Foreign Fields,1495,32,2,False,Alternatív,0.0,0.0,False
+7224432,George Ogilvie,1748,15,2,False,Alternatív,0.0,0.0,False
+6866545,Plàsi,888,41,2,False,Folk,0.0,0.0,False
+4998645,David O'Dowda,2786,10,2,False,Pop,0.0,0.0,False
+3266901,Hayden Calnin,3437,54,2,False,Alternatív,0.0,0.0,False
+4919636,Sean Christopher,868,20,2,False,Folk,0.0,0.0,False
+4858365,Talos,3591,54,2,False,Alternatív,0.0,0.0,False
+4588498,French For Rabbits,1185,24,2,False,Alternatív,0.0,0.0,False
+6761929,L'Aupaire,3428,43,2,False,Folk,0.0,0.0,False
+92795542,Luca Wilding,286,23,2,False,Folk,0.04,0.0,False
+406641,Leif Vollebekk,6820,23,2,False,Alternatív,0.0,0.0,False
+8218274,Eleni Drake,787,22,2,False,Alternatív,0.0,0.0,False
+7177566,Ella Grace,712,52,2,False,Pop,0.0,0.0,False
+14882685,Black Sea Dahu,12834,36,2,False,Alternatív,0.12,0.0,False
+496181,Nick Mulvey,134751,39,2,False,Alternatív,0.0,0.0,False
+173971687,Geoffroy,63,6,2,False,Alternatív,0.0,0.0,False
+394131,Dekker,4143,46,2,False,Alternatív,0.0,0.0,False
+1269328,Chris Staples,1335,20,2,False,Alternatív,0.0,0.0,False
+11654939,Waiting for Smith,265,36,2,False,Folk,0.0,0.0,False
+109475802,Mar Malade,1626,30,2,False,Alternatív,0.0,0.0,False
+4627106,Geoffroy,3280,13,2,False,Elektronikus zene,0.0,0.0,False
+74444,Fleet Foxes,166872,17,2,False,Alternatív,0.0,0.0,False
+13321747,Angie McMahon,3415,28,2,False,Alternatív,0.0,0.0,False
+1053062,Mutual Benefit,2511,21,2,False,Alternatív,0.0,0.0,False
+3729881,Night Beds,1439,25,2,False,Alternatív,0.0,0.0,False
+3714521,Marika Hackman,14128,31,2,False,Alternatív,0.0,0.0,False
+54032542,Co Lee,323,56,2,False,Rap/Hip Hop,0.38,1.0,True
+89993822,Solére,64,23,2,False,Pop,0.5,1.0,True
+203252127,ANUBII$,46,5,2,False,Rap/Hip Hop,0.67,1.0,True
+50762702,Lil Frakk,344,41,2,False,Rap/Hip Hop,0.5,1.0,True
+6302602,Mikee Mykanic,7818,44,2,False,Rap/Hip Hop,0.58,1.0,True
+1090433,SiSi,581,76,2,False,Pop,0.12,1.0,True
+288512,Parno Graszt,3853,14,2,False,Pop,0.67,0.0,False
+1963,Pannonia Allstars Ska Orchestra,7696,24,2,False,Alternatív,0.12,0.75,True
+12227468,aurevoir.,472,16,2,False,Pop,0.71,1.0,True
+7142973,Góbé,192,77,2,False,Alternatív,0.27,1.0,True
+4315325,Berkes Olivér,1300,22,2,False,Pop,0.7,1.0,True
+1539547,Children Of Distance,64619,62,2,False,Rap/Hip Hop,0.73,1.0,True
+7120625,Szakács Gergő,1563,17,2,False,Pop,0.78,1.0,True
+57553912,Azahriah,6938,45,2,False,Pop,0.23,1.0,True
+79455642,Manuel,6707,35,2,False,Pop,0.19,1.0,True
+1442145,Desh,4268,226,2,False,Pop,0.12,1.0,True
+12834819,T. Danny,7596,64,2,False,Rap/Hip Hop,0.5,1.0,True
+9812410,Bsw,20340,57,2,False,Pop,0.35,1.0,True
+7504026,Tóth Andi,2156,29,2,False,Pop,0.42,1.0,True
+992816,L.L. Junior,54821,37,2,False,Pop,0.69,1.0,True
+1569284,Fluor,3293,46,2,False,Alternatív,0.42,1.0,True
+14289113,Burai,4942,83,2,False,Pop,0.46,1.0,True
+85960762,Curtis,53,51,2,False,Rap/Hip Hop,0.12,1.0,True
+137221172,Magyar Banda,99,15,2,False,Pop,0.56,1.0,True
+311756601,Zanzibar,49,19,2,False,Pop,0.65,1.0,True
+10976,Gáspár Laci,5858,35,2,False,Pop,0.69,1.0,True
+281597,Pápai Joci,6310,41,2,False,Pop,0.85,1.0,True
+6301486,Pixa,8216,32,2,False,Dance,0.38,1.0,True
+65594812,Nemazalány,2832,48,2,False,Pop,0.65,1.0,True
+11694271,Opitz Barbara,2436,18,2,False,Pop,0.68,1.0,True
+96,Hooligans,43596,47,2,False,Rock,0.65,1.0,True
+1527129,Hosok,21874,53,2,False,Rap/Hip Hop,0.62,1.0,True
+72231,Triggerfinger,43296,27,2,False,Pop,0.0,0.0,False
+1417064,Birth Of Joy,6596,4,2,False,Alternatív,0.0,0.05,False
+890,The Dandy Warhols,83601,39,2,False,Alternatív,0.0,0.0,False
+1945,Jack White,343219,29,2,False,Alternatív,0.0,0.0,False
+1068,The Kills,230429,36,2,False,Alternatív,0.0,0.0,False
+581844,The Sore Losers,8275,15,2,False,Alternatív,0.0,0.0,False
+153787,The Craftmen Club,2872,4,2,False,Pop,0.0,0.0,False
+1202,The Raconteurs,167452,14,2,False,Alternatív,0.0,0.0,False
+4875590,No Money Kids,7304,49,2,False,Rock,0.0,0.0,False
+11977484,Gunwood,2453,9,2,False,Alternatív,0.0,0.0,False
+4438547,The Wanton Bishops,7939,10,2,False,Alternatív,0.0,0.0,False
+423461,DeWolff,9002,35,2,False,Rock,0.0,0.0,False
+433746,Little Hurricane,6339,14,2,False,Alternatív,0.0,0.0,False
+9700354,KO KO MO,27786,16,2,False,Rock,0.06,0.0,False
+4413985,Heymoonshaker,18256,4,2,False,Rock,0.0,0.0,False
+4091709,The Strypes,17690,11,2,False,Alternatív,0.0,0.0,False
+4334668,The Buns,2215,5,2,False,Rock,0.0,0.0,False
+6286270,Archi Deep,488,24,2,False,Rock,0.04,0.0,False
+2292711,Nic Cester,966,14,2,False,Alternatív,0.0,0.0,False
+113919822,Aucklane,315,8,2,False,Rock,0.0,0.0,False
+3368,Alabama 3,8055,46,2,False,Alternatív,0.0,0.0,False
+11067,The BellRays,6657,22,2,False,Rock,0.0,0.0,False
+3057351,Harold Martinez,1806,8,2,False,Latin Music,0.22,0.0,False
+6937705,Bosco Rogers,1993,7,2,False,Alternatív,0.0,0.0,False
+1042308,CONCRETE KNIVES,14918,4,2,False,Alternatív,0.0,0.0,False
+1363,The Rapture,69391,16,2,False,Alternatív,0.0,0.0,False
+6289,Poni Hoax,18038,11,2,False,Alternatív,0.0,0.0,False
+14339,Bikini Machine,5406,9,2,False,Rock,0.0,0.0,False
+62971,The Heavy,61555,30,2,False,Rock,0.0,0.0,False
+356529,Django Django,61494,61,2,False,Alternatív,0.0,0.0,False
+5733487,Benjamin Booker,8568,8,2,False,Alternatív,0.0,0.0,False
+383986,Boogers,1608,6,2,False,Alternatív,0.0,0.0,False
+2698761,The Madcaps,2378,6,2,False,Alternatív,0.0,0.0,False
+485667,Sallie Ford & the Sound Outside,10331,4,2,False,Alternatív,0.0,0.0,False
+146037,The Wave Pictures,4816,62,2,False,Alternatív,0.0,0.0,False
+152598,French Cowboy,1558,6,2,False,Alternatív,0.0,0.0,False
+291594,Heavy Trash,5370,3,2,False,Alternatív,0.0,0.0,False
+5812291,Bror Gunnar Jansson,10302,18,2,False,Rock,0.0,0.0,False
+253670,She Keeps Bees,6230,14,2,False,Alternatív,0.0,0.0,False
+1004087,Slow Joe & the Ginger Accident,7815,6,2,False,Rock,0.0,0.0,False
+1414,16 Horsepower,27287,12,2,False,Alternatív,0.0,0.0,False
+311363,Applause,8766,8,2,False,Alternatív,0.0,0.0,False
+652588,Anna Calvi,37219,31,2,False,Alternatív,0.0,0.0,False
+397322,Sallie Ford,2514,2,2,False,Alternatív,0.0,0.0,False
+10623,Holly Golightly,6132,30,2,False,Alternatív,0.0,0.0,False
+72238,Laetitia Sheriff,5985,5,2,False,Alternatív,0.0,0.0,False
+312506,Lena Deluxe,2179,3,2,False,Pop,0.0,0.0,False
+13366,Hey Hey My My,9287,11,2,False,Alternatív,0.0,0.0,False
+1596,Calexico,59174,25,2,False,Alternatív,0.0,0.0,False
+65771,Black Lips,11559,26,2,False,Alternatív,0.0,0.0,False
+4890042,The Amazing Snakeheads,3641,9,2,False,Alternatív,0.0,0.0,False
+5406,The Brian Jonestown Massacre,46984,55,2,False,Alternatív,0.04,0.0,False
+9027,The Black Angels,52774,21,2,False,Alternatív,0.09,0.0,False
+4395680,Drenge,12756,11,2,False,Rock,0.0,0.0,False
+13487,Yak,2538,18,2,False,Alternatív,0.0,0.0,False
+4334522,Mozes And The Firstborn,4110,14,2,False,Alternatív,0.07,0.0,False
+561977,Night Beats,8554,32,2,False,Alternatív,0.04,0.0,False
+826774,Miles Kane,78860,46,2,False,Alternatív,0.0,0.0,False
+1331,Babyshambles,112537,19,2,False,Alternatív,0.0,0.0,False
+1316,Millionaire,2643,16,2,False,Alternatív,0.0,0.0,False
+78932,Alberta Cross,3793,56,2,False,Alternatív,0.0,0.0,False
+1313,Juliette Lewis,20722,3,2,False,Pop,0.0,0.0,False
+3907,The Duke Spirit,6647,17,2,False,Alternatív,0.0,0.0,False
+15762,Kill the Young,4562,8,2,False,Rock,0.0,0.0,False
+894,Hollywood Porn Stars,2814,9,2,False,Rock,0.0,0.0,False
+3367,Louis XIV,4798,16,2,False,Alternatív,0.0,0.0,False
+17290,Stuck in the Sound,42949,15,2,False,Alternatív,0.0,0.0,False
+4378,The Raveonettes,36051,66,2,False,Alternatív,0.0,0.0,False
+2000,The Dead 60s,3623,2,2,False,Alternatív,0.0,0.0,False
+1180,Infadels,2259,14,2,False,Elektronikus zene,0.0,0.0,False
+4276,Art Brut,7951,23,2,False,Alternatív,0.04,0.0,False
+1241535,The Hotrats,310,6,2,False,Alternatív,0.0,0.0,False
+5550,Boss Hog,1615,4,2,False,Alternatív,0.0,0.0,False
+126842,The Jon Spencer Blues Explosion,19925,20,2,False,Alternatív,0.0,0.0,False
+1767,The Rakes,13184,3,2,False,Alternatív,0.0,0.0,False
+2898911,Deap Vally,13213,39,2,False,Rock,0.0,0.0,False
+5508,Eagles of Death Metal,115889,20,2,False,Rock,0.0,0.0,False
+1638,The Vines,55108,22,2,False,Rock,0.0,0.0,False
+910,The Von Bondies,5999,11,2,False,Alternatív,0.0,0.0,False
+1295761,FIDLAR,27046,38,2,False,Alternatív,0.0,0.0,False
+1006522,Kid Karate,1547,10,2,False,Alternatív,0.0,0.0,False
+11423308,Starcrawler,5032,16,2,False,Alternatív,0.0,0.0,False
+636,The White Stripes,1325305,33,2,False,Alternatív,0.0,0.0,False
+2483,The Black Keys,1101857,51,2,False,Alternatív,0.0,0.0,False
+4738,Mark Lanegan,41746,42,2,False,Alternatív,0.0,0.0,False
+621,The Hives,248884,31,2,False,Rock,0.0,0.0,False
+1280,Spoon,48308,51,2,False,Alternatív,0.0,0.0,False
+1724,The Datsuns,7012,32,2,False,Alternatív,0.0,0.0,False
+408918,Findlay,8880,16,2,False,Alternatív,0.0,0.0,False
+83366202,Vertical,341,7,2,False,Rock,0.0,0.0,False
+257048,Rhum For Pauline,4066,5,2,False,Pop,0.0,0.0,False
+74806,The Virgins,33911,12,2,False,Alternatív,0.0,0.0,False
+7698394,Bantam Lyons,1612,7,2,False,Rock,0.12,0.0,False
+12803797,Mattiel,2956,15,2,False,Alternatív,0.0,0.0,False
+1664472,Hidden Charms,1406,12,2,False,Alternatív,0.0,0.0,False
+5284382,FFS,8031,3,2,False,Alternatív,0.0,0.0,False
+793766,The Districts,7260,23,2,False,Alternatív,0.0,0.0,False
+1059974,Black Pistol Fire,28886,15,2,False,Alternatív,0.06,0.0,False
+2334661,James Leg,2158,6,2,False,Rock,0.0,0.0,False
+260872,The Rumours,1850,36,2,False,Rock,0.0,0.0,False
+346265,Vismets,3498,5,2,False,Alternatív,0.17,0.0,False
+55162,Soma,128776,10,2,False,Pop,0.0,0.0,False
+55072,Rhesus,2181,7,2,False,Alternatív,0.0,0.0,False
+132094,Neimo,3191,22,2,False,Alternatív,0.0,0.0,False
+1320,Supergrass,78251,50,2,False,Rock,0.0,0.0,False
+179770,The Hickey Underworld,2766,12,2,False,Alternatív,0.0,0.0,False
+418671,Guards,2244,20,2,False,Alternatív,0.05,0.0,False
+666753,The Bewitched Hands,6818,7,2,False,Alternatív,0.0,0.0,False
+3773,New Young Pony Club,10805,16,2,False,Pop,0.0,0.0,False
+16004,White Rabbits,5736,6,2,False,Alternatív,0.0,0.0,False
+152794,We Have Band,14802,21,2,False,Alternatív,0.0,0.0,False
+74684,John & Jehn,4491,5,2,False,Alternatív,0.0,0.0,False
+1651,Grand National,2037,29,2,False,Rap/Hip Hop,0.0,0.0,False
+3079581,Divine Fits,2432,3,2,False,Alternatív,0.0,0.0,False
+13884,Sharko,5540,23,2,False,Alternatív,0.04,0.0,False
+257598,The Popopopops,10012,4,2,False,Alternatív,0.0,0.0,False
+75972,LoneLady,2079,22,2,False,Alternatív,0.0,0.0,False
+1014337,Great Mountain Fire,3703,13,2,False,Alternatív,0.0,0.0,False
+75784,Cajun Dance Party,3315,3,2,False,Alternatív,0.0,0.0,False
+10775034,Mondo Cozmo,1388,21,2,False,Alternatív,0.0,0.0,False
+112399,The Silver Seas,1104,10,2,False,Alternatív,0.0,0.0,False
+1260372,The Arcs,11493,17,2,False,Rock,0.0,0.0,False
+1597338,Beans & Fatback,1233,12,2,False,Alternatív,0.0,0.0,False
+7246,Two Gallants,5726,12,2,False,Alternatív,0.0,0.0,False
+258640,White Denim,11207,28,2,False,Alternatív,0.0,0.0,False
+402126,Phoebe Killdeer,7306,17,2,False,Alternatív,0.0,0.0,False
+167562,Dan Auerbach,32552,8,2,False,Alternatív,0.0,0.0,False
+356538,Crocodiles,3979,22,2,False,Alternatív,0.0,0.0,False
+270189,Pete and the Pirates,5899,11,2,False,Pop,0.0,0.0,False
+9293,Albert Hammond Jr.,28301,17,2,False,Alternatív,0.0,0.0,False
+5360,The Long Blondes,3026,12,2,False,Alternatív,0.0,0.0,False
+1022,The Libertines,192376,26,2,False,Alternatív,0.0,0.0,False
+12802,Good Shoes,6108,2,2,False,Alternatív,0.0,0.0,False
+4489,Dirty Pretty Things,18811,10,2,False,Rock,0.0,0.0,False
+4436990,Will Butler,4451,12,2,False,Alternatív,0.0,0.0,False
+6382,The Sunshine Underground,6885,19,2,False,Rock,0.0,0.0,False
+1352,Clap Your Hands Say Yeah,27142,19,2,False,Alternatív,0.0,0.0,False
+6729129,Carl Barat And The Jackals,3289,7,2,False,Rock,0.0,0.0,False
+4052516,The Family Rain,3008,24,2,False,Rock,0.0,0.0,False
+1008842,King Tuff,5355,16,2,False,Alternatív,0.0,0.0,False
+442775,Bass Drum of Death,12648,19,2,False,Alternatív,0.0,0.0,False
+507332,Tijuana Panthers,2871,19,2,False,Rock,0.0,0.0,False
+402814,Elephant Stone,3647,28,2,False,Rock,0.04,0.0,False
+523165,The Mystery Lights,5820,10,2,False,Rock,0.0,0.0,False
+4428,The Detroit Cobras,5156,9,2,False,Alternatív,0.0,0.0,False
+4234,The Dirtbombs,3828,9,2,False,Alternatív,0.0,0.0,False
+397318,Endless Boogie,1909,11,2,False,Alternatív,0.0,0.0,False
+286937,Reverend Beat-Man,3762,16,2,False,Alternatív,0.0,0.0,False
+144451,Desert Sessions,11720,2,2,False,Alternatív,0.0,0.0,False
+9602,Motorpsycho,6810,84,2,False,Rock,0.0,0.0,False
+1685,Dead Meadow,7214,21,2,False,Rock,0.0,0.0,False
+412252,Sleepy Sun,5008,11,2,False,Alternatív,0.0,0.0,False
+2750711,All Them Witches,35585,40,2,False,Rock,0.04,0.0,False
+14501,Ataxia,5259,4,2,False,Rock,0.0,0.0,False
+98908,Masters of Reality,3587,11,2,False,Rock,0.0,0.0,False
+391723,Wolf People,2089,9,2,False,Alternatív,0.0,0.0,False
+3713171,Dirty Sound Magnet,4881,13,2,False,Rock,0.0,0.0,False
+2108971,Blues Pills,27032,22,2,False,Rock,0.0,0.0,False
+4812970,MaidaVale,1230,9,2,False,Rock,0.0,0.0,False
+7262,Brant Bjork,11478,27,2,False,Rock,0.08,0.0,False
+266753,Fuzz,14178,14,2,False,Alternatív,0.0,0.0,False
+71719,Goat,11541,42,2,False,Rock,0.04,0.0,False
+5424294,The Bohicas,2980,4,2,False,Alternatív,0.0,0.0,False
+398656,We Were Promised Jetpacks,13271,23,2,False,Alternatív,0.0,0.0,False
+1247,Kasabian,815692,80,2,False,Alternatív,0.0,0.0,False
+11335,Cold War Kids,73701,57,2,False,Alternatív,0.0,0.0,False
+100389612,Charlie,301,113,2,False,Elektronikus zene,0.12,1.0,True
+3033,Bikini,5681,73,2,False,Rock,0.38,1.0,True
+215233,United,2033,46,2,False,Pop,0.23,1.0,True
+5401835,Nagy Feró és a Beatrice,9582,5,2,False,Rock,1.0,1.0,True
+12681751,Edda,160,40,2,False,Pop,0.04,1.0,True
+5308825,Jazz+az,614,3,2,False,Pop,0.75,1.0,True
+1552280,Varga Viktor,1311,35,2,False,Pop,0.58,1.0,True
+65526,Tátrai Band,944,10,2,False,Pop,0.73,1.0,True
+64884,Zámbó Jimmy,6881,23,2,False,Pop,0.58,1.0,True
+160791252,V'Moto-Rock,60,6,2,False,Klasszikus,0.43,1.0,True
+281006,R-Go,170,14,2,False,Klasszikus,0.4,1.0,True
+458508,Neoton Familia,4519,40,2,False,Klasszikus,0.73,1.0,True
+70685,Rapülök,969,4,2,False,Pop,0.6,1.0,True
+67490,Kft,5319,34,2,False,Pop,0.62,1.0,True
+115298,Groovehouse,2930,20,2,False,Pop,0.57,1.0,True
+1399928,Happy Gang,190,12,2,False,Pop,0.38,1.0,True
+263008,Hungaria,524,12,2,False,Klasszikus,0.62,1.0,True
+6540,Cserháti Zsuzsa,2671,10,2,False,Pop,0.82,1.0,True
+1511773,Máté Péter,2728,7,2,False,Pop,1.0,1.0,True
+4439573,Ferenc Demjén,399,9,2,False,Klasszikus,0.8,1.0,True
+10884,Desperado,6991,103,2,False,Rap/Hip Hop,0.19,1.0,True
+215383,V-Tech,10723,22,2,False,Pop,0.57,1.0,True
+5302913,Majka és Curtis,14295,5,2,False,Rap/Hip Hop,0.83,1.0,True
+9910190,Geszti,189,23,2,False,Pop,0.75,1.0,True
+280390,Kerozin,2142,18,2,False,Pop,0.63,1.0,True
+450595,Péter Máté,178,14,2,False,Klasszikus,0.73,1.0,True
+10504205,Kollányi Zsuzsi,2255,35,2,False,Pop,0.81,1.0,True
+469406,Irie Maffia,26792,41,2,False,Reggae,0.35,1.0,True
+171192717,Marics Peti,172,19,2,False,Rap/Hip Hop,0.45,1.0,True
+127032772,Mirror Glimpse,339,6,2,False,Rap/Hip Hop,0.71,1.0,True
+116419302,ajsa luna,100,16,2,False,Pop,0.59,1.0,True
+14245725,gyuris,671,29,2,False,Rap/Hip Hop,0.5,1.0,True
+98175162,Bruno X Spacc,3828,43,2,False,Rap/Hip Hop,0.12,1.0,True
+65438922,Nagy Bogi,321,34,2,False,Pop,0.77,1.0,True
+91432962,Kkevin,2807,53,2,False,Rap/Hip Hop,0.31,1.0,True
+84045292,Filo,129,33,2,False,Pop,0.54,1.0,True
+162188472,Pogány Induló,1886,20,2,False,Rap/Hip Hop,0.81,1.0,True
+135094882,Vzs,641,41,2,False,Rap/Hip Hop,0.46,1.0,True
+80514092,Vini,415,105,2,False,Rap/Hip Hop,0.15,1.0,True
+50033762,Belaño,184,39,2,False,Rap/Hip Hop,0.35,1.0,True
+189212047,Mihályfi Luca,126,16,2,False,Pop,0.35,1.0,True
+201180117,Ótvar Pestis,147,30,2,False,Rap/Hip Hop,0.58,1.0,True
+14535,Jon McLaughlin,9742,33,2,False,Pop,0.0,0.0,False
+13617,Matt Wertz,8301,31,2,False,Ismeretlen,0.0,0.0,False
+80681,Tyrone Wells,11395,53,2,False,Ismeretlen,0.0,0.0,False
+4200,Joshua Radin,43035,73,2,False,Alternatív,0.0,0.0,False
+3277,Matt Nathanson,22295,45,2,False,Alternatív,0.0,0.0,False
+78307,Graham Colton,2419,69,2,False,Ismeretlen,0.0,0.0,False
+4114,Missy Higgins,27692,33,2,False,Rock,0.0,0.0,False
+210730,Tristan Prettyman,6733,11,2,False,Pop,0.0,0.0,False
+1389730,Lewis Watson,157700,55,2,False,Alternatív,0.0,0.0,False
+8224,Josh Kelley,6914,67,2,False,Pop,0.0,0.0,False
+4524,Anna Nalick,12243,12,2,False,Alternatív,0.0,0.0,False
+6566077,You+Me,16059,3,2,False,Pop,0.0,0.0,False
+5305,Howie Day,24441,13,2,False,Pop,0.0,0.0,False
+298609,Ron Pope,26607,0,2,False,Ismeretlen,0.0,0.0,False
+3260521,Ryan O'Shaughnessy,2577,19,2,False,Pop,0.0,0.0,False
+1197556,Jamie Lawson,23139,19,2,False,Ismeretlen,0.0,0.0,False
+5095659,Michael Prins,1399,17,2,False,Alternatív,0.0,0.0,False
+411432,Griffin House,2283,25,2,False,Rock,0.0,0.0,False
+5894370,Kurt Hugo Schneider,10201,297,2,False,Pop,0.0,0.0,False
+3730791,Megan Nicole,188024,88,2,False,Pop,0.0,0.0,False
+5345286,Sam Tsui,71679,10,2,False,Ismeretlen,0.0,0.0,False
+2466581,Andie Case,76474,174,2,False,Pop,0.0,0.0,False
+1049379,Alex Goot,92106,224,2,False,Ismeretlen,0.0,0.0,False
+319746,Alex G,2305,151,2,False,Ismeretlen,0.0,0.0,False
+802068,Tiffany Alvord,155194,178,2,False,Pop,0.0,0.0,False
+7178864,Travis Atreo,1819,261,2,False,Pop,0.0,0.0,False
+5293846,Corey Gray,7673,69,2,False,Rock,0.0,0.0,False
+5189863,Nicole Cross,14782,80,2,False,Pop,0.0,0.0,False
+410805,Landon Austin,4521,232,2,False,Pop,0.0,0.0,False
+2252841,Ben Woodward,944,174,2,False,Pop,0.0,0.0,False
+1146847,Jake Coco,9330,40,2,False,Rock,0.0,0.0,False
+311746,Savannah Outen,17430,55,2,False,Pop,0.0,0.0,False
+11230614,The Cameron Collective,103,17,2,False,Rock,0.0,0.0,False
+10583693,Dave Winkler,980,86,2,False,Pop,0.0,0.0,False
+5547189,Sofia Karlberg,28957,66,2,False,Pop,0.0,0.0,False
+2910061,Christina Grimmie,183698,4,2,False,Elektronikus zene,0.0,0.0,False
+11095968,Zane Jayson Johns,188,6,2,False,Rock,0.0,0.0,False
+68,Kelly Clarkson,3157096,158,2,False,Pop,0.0,0.0,False
+445137,Glee Cast,458647,97,2,False,Pop,0.0,0.0,False
+7023,Idina Menzel,164421,55,2,False,Pop,0.04,0.0,False
+151043,David Archuleta,158107,51,2,False,Pop,0.19,0.0,False
+1477615,Cimorelli,175726,202,2,False,Pop,0.0,0.0,False
+13639,Leona Lewis,865884,62,2,False,Pop,0.0,0.0,False
+5009912,Jordan Smith,7251,11,2,False,Pop,0.0,0.0,False
+541782,Darren Criss,93276,19,2,False,Alternatív,0.0,0.0,False
+1489,Natasha Bedingfield,160007,62,2,False,Pop,0.0,0.0,False
+1534419,Pentatonix,455535,84,2,False,Pop,0.0,0.0,False
+199336,Sara Ramirez,4138,3,2,False,Rock,0.0,0.0,False
+251454,Måns Zelmerlöw,38737,64,2,False,Pop,0.08,0.0,False
+14580005,Loving Caliber,6305,2,2,False,Dance,0.0,0.0,False
+2388341,Jessica Lowndes,1310,47,2,False,Pop,0.0,0.0,False
+4043368,A Great Big World,260181,29,2,False,Pop,0.0,0.0,False
+4924358,Jordan Fisher,21101,8,2,False,Pop,0.0,0.0,False
+4041867,Laura Marano,29198,43,2,False,Pop,0.0,0.0,False
+12343,Ashley Tisdale,126693,36,2,False,Pop,0.0,0.0,False
+516830,Gabrielle Aplin,98470,86,2,False,Pop,0.0,0.0,False
+16797,Ingrid Michaelson,72580,59,2,False,Pop,0.0,0.0,False
+9811408,Calum Scott,497090,84,2,False,Pop,0.0,0.0,False
+2668241,Gavin James,137891,74,2,False,Pop,0.0,0.0,False
+14713,Sara Bareilles,155580,34,2,False,Pop,0.0,0.0,False
+5021724,Jasmine Thompson,161300,86,2,False,Pop,0.0,0.0,False
+2992371,Madilyn,138957,148,2,False,Rock,0.0,0.0,False
+107666,Birdy,1385576,83,2,False,Alternatív,0.0,0.0,False
+5947476,Alex & Sierra,45854,3,2,False,Pop,0.0,0.0,False
+153,Gavin DeGraw,99933,45,2,False,Pop,0.0,0.0,False
+2137661,Gavin Mikhail,8198,140,2,False,Rock,0.0,0.0,False
+12088868,Lewis Capaldi,1223422,52,2,False,Alternatív,0.0,0.0,False
+4432402,Leroy Sanchez,41618,51,2,False,Pop,0.04,0.0,False
+1939,Maria Mena,16485,65,2,False,Pop,0.0,0.0,False
+4091990,Jada Facer,5987,206,2,False,Pop,0.0,0.0,False
+4732999,James Bay,806798,47,2,False,Alternatív,0.0,0.0,False
+9292562,Tom Speight,1969,70,2,False,Folk,0.0,0.0,False
+60386452,Ten Towers,495,18,2,False,Folk,0.05,0.0,False
+513210,BEN ABRAHAM,1221,34,2,False,Alternatív,0.0,0.0,False
+60234302,Volcan Peaks,253,6,2,False,Folk,0.0,0.0,False
+5646715,Dan Owen,3534,50,2,False,Rock,0.0,0.0,False
+5000366,Jake Etheridge,901,37,2,False,Ismeretlen,0.0,0.0,False
+5506800,Armon Jay,279,11,2,False,Alternatív,0.0,0.0,False
+12585426,Sture Zetterberg,509,18,2,False,Pop,0.0,0.0,False
+4042947,Bootstraps,1954,12,2,False,Folk,0.0,0.0,False
+5970612,Secret Nation,505,11,2,False,Rock,0.0,0.0,False
+241143,Phillip Larue,1062,43,2,False,Alternatív,0.0,0.0,False
+668461,Amy Stroup,2169,47,2,False,Ismeretlen,0.0,0.0,False
+470916,Rosi Golan,2376,11,2,False,Ismeretlen,0.0,0.0,False
+5447628,Tyler Brown Williams,298,38,2,False,Ismeretlen,0.0,0.0,False
+12616467,Mabes,391,15,2,False,Pop,0.0,0.0,False
+389816,Jill Andrews,2638,53,2,False,Rock,0.0,0.0,False
+4102123,Gareth Dunlop,1075,32,2,False,Ismeretlen,0.0,0.0,False
+5076452,Aaron Krause,459,4,2,False,Alternatív,0.0,0.0,False
+478697,Lee DeWyze,6979,28,2,False,Alternatív,0.0,0.0,False
+7922180,Sweet Baby May,1039,3,2,False,Pop,0.0,0.0,False
+8376996,Once Jamison,766,7,2,False,Pop,0.0,0.0,False
+4845736,Chansons Funéraires,82,1,2,False,Ismeretlen,0.5,0.0,False
+1619566,Marcus Collins,20420,3,2,False,Pop,0.0,0.0,False
+1669241,Tune Robbers,368,376,2,False,Pop,0.0,0.0,False
+4930723,Chart Stormers,2910,484,2,False,Pop,0.0,0.0,False
+72693,Oceana,16826,42,2,False,Pop,0.0,0.0,False
+4221,Mademoiselle,1266,36,2,False,Pop,0.0,0.0,False
+11649381,2017 Billboard Masters,1136,323,2,False,Pop,0.0,0.0,False
+9941910,Crash Cars,237,1,2,False,Pop,0.0,0.0,False
+9966378,jo.sco,60,1,2,False,Rock,0.0,0.0,False
+4742929,As Animals,8977,6,2,False,Pop,0.0,0.0,False
+4400693,Let Her Go,6577,3,2,False,Alternatív,0.0,0.0,False
+1394174,Marlon Roudette,97646,9,2,False,Pop,0.0,0.0,False
+6174482,TV House Band,217,4,2,False,Pop,0.0,0.0,False
+91554,Streetz,35,120,2,False,Rap/Hip Hop,0.0,0.0,False
+101374,Café Amargo,185,10,2,False,Alternatív,0.18,0.0,False
+5791,Berenice,1557,29,2,False,Pop,0.04,0.0,False
+5510501,This Is Radio,65,2,2,False,Pop,0.0,0.0,False
+5518448,Guided by Greed,361,1,2,False,Pop,0.0,0.0,False
+6691915,Alex Aiono,70324,50,2,False,Pop,0.0,0.0,False
+13915273,2018 DJ Grime,166,56,2,False,Rap/Hip Hop,0.0,0.0,False
+7946320,Vibe2Vibe,511,65,2,False,Pop,0.0,0.0,False
+8683536,When It's the End,572,2,2,False,Pop,0.0,0.0,False
+9398806,Sassydee,259,109,2,False,Pop,0.0,0.0,False
+89866262,Falan Dave,86,2,2,False,Pop,0.0,0.0,False
+13898691,2018 Dynamo Hitz,31,53,2,False,Alternatív,0.0,0.0,False
+9425050,Once Jameson,113,3,2,False,Pop,0.0,0.0,False
+14825639,Pro Bills,44,82,2,False,Pop,0.04,0.0,False
+1097709,Sam Smith,5605531,108,2,False,Pop,0.0,0.0,False
+5534275,Mondays,279,16,2,False,Pop,0.0,0.0,False
+12489874,UK Top 40 Backing Tracks 2017,326,1,2,False,Pop,0.0,0.0,False
+85377612,JK Jones,114,11,2,False,Ismeretlen,0.0,0.0,False
+4462386,Radio City DJ's,701,4,2,False,Gyerekek,0.0,0.0,False
+1146121,Jason Black,63,7,2,False,Pop,0.0,0.0,False
+12050490,Cooper Lee,129,8,2,False,Pop,0.0,0.0,False
+11673761,2017 Prof Beaks,361,139,2,False,Pop,0.04,0.0,False
+9036740,Quinn XCII,14705,60,2,False,Pop,0.0,0.0,False
+5340439,Jon Bellion,70689,31,2,False,Pop,0.0,0.0,False
+5760774,Jake Scott,3337,82,2,False,Pop,0.0,0.0,False
+5406531,Virginia To Vegas,1709,38,2,False,Pop,0.0,0.0,False
+5403547,Rence,444,66,2,False,Rap/Hip Hop,0.0,0.0,False
+11240235,Blake Rose,2267,22,2,False,Alternatív,0.0,0.0,False
+112870,We Three,5738,49,2,False,Pop,0.0,0.0,False
+65838882,The Astronomers,329,9,2,False,Pop,0.0,0.0,False
+399408,John K,3311,31,2,False,Pop,0.0,0.0,False
+6371150,Josie Dunne,849,42,2,False,Pop,0.0,0.0,False
+9894842,Christian French,3776,49,2,False,Pop,0.0,0.0,False
+9953716,Quinn Lewis,640,32,2,False,Pop,0.0,0.0,False
+120295462,sammy rash,1509,142,2,False,Pop,0.0,0.0,False
+2254491,Jake Miller,70535,58,2,False,Pop,0.04,0.0,False
+11151946,Ocean Park Standoff,1092,11,2,False,Alternatív,0.0,0.0,False
+13952055,Suriel Hess,2341,20,2,False,Pop,0.0,0.0,False
+4947790,David Hugo,770,40,2,False,Pop,0.0,0.0,False
+13837521,Louyah,1680,38,2,False,Pop,0.0,0.0,False
+7841120,Astrid S,55541,80,2,False,Pop,0.0,0.0,False
+14484105,Chris James,1767,55,2,False,Pop,0.0,0.0,False
+4011,Jason Mraz,2419789,87,2,False,Pop,0.0,0.0,False
+563882,Emeli Sandé,512167,57,2,False,Pop,0.04,0.0,False
+312,Daniel Powter,51092,19,2,False,Pop,0.0,0.0,False
+685,Train,1024635,53,2,False,Pop,0.0,0.0,False
+1007881,Rebecca Ferguson,107734,19,2,False,Pop,0.0,0.0,False
+259131,Paloma Faith,775565,47,2,False,Pop,0.0,0.0,False
+412332,Matt Simons,63944,45,2,False,Pop,0.04,0.0,False
+287,James Blunt,1563129,62,2,False,Pop,0.0,0.0,False
+4101559,Rag'n'Bone Man,1223374,48,2,False,Pop,0.04,0.0,False
+17331,Justin Nozuka,59253,42,2,False,Alternatív,0.0,0.0,False
+16853,Jack Savoretti,40986,84,2,False,Ismeretlen,0.0,0.0,False
+598,John Mayer,1040958,32,2,False,Pop,0.0,0.0,False
+625,Natalie Imbruglia,207918,34,2,False,Pop,0.0,0.0,False
+1641705,JP Cooper,205318,70,2,False,Ismeretlen,0.0,0.0,False
+263,Hanson,96405,46,2,False,Pop,0.0,0.0,False
+13893,Gary Barlow,84784,25,2,False,Pop,0.0,0.0,False
+1761,Rob Thomas,53162,39,2,False,Pop,0.0,0.0,False
+1624,LeAnn Rimes,131645,92,2,False,Pop,0.0,0.0,False
+1344,Sarah McLachlan,125363,55,2,False,Pop,0.0,0.0,False
+372617,Boyce Avenue,657960,166,2,False,Rock,0.0,0.0,False
+399182,Matthew Perryman Jones,6242,26,2,False,Rock,0.0,0.0,False
+504366,Ryan Keen,12245,21,2,False,Pop,0.0,0.0,False
+507710,Charlene Soraia,6648,13,2,False,Folk,0.0,0.0,False
+205216,Lucy Schwartz,2784,25,2,False,Pop,0.0,0.0,False
+15012,Newton Faulkner,37952,60,2,False,Pop,0.0,0.0,False
+820055,Matthew Mayfield,6368,21,2,False,Rock,0.0,0.0,False
+5313379,Leo Stannard,2141,44,2,False,Elektronikus zene,0.0,0.0,False
+199299,Katie Herzig,4892,27,2,False,Alternatív,0.0,0.0,False
+430010,Trent Dabbs,2743,28,2,False,Rock,0.0,0.0,False
+471710,Sara Jackson-Holman,7341,28,2,False,Pop,0.0,0.0,False
+5289040,Rafael Furtado,8904,0,2,False,Ismeretlen,0.0,0.0,False
+6806947,Priscila Brenner,1907,11,2,False,Pop,0.17,0.0,False
+5312692,Gustavo Trebien,4551,31,2,False,Rock,0.0,0.0,False
+49342342,Nonô,30259,4,2,False,Elektronikus zene,0.0,0.0,False
+534382,Jamz,40270,128,2,False,Rap/Hip Hop,0.04,0.0,False
+5259726,Sam Alves,184923,8,2,False,Pop,0.44,0.0,False
+180594077,Acústico NAVARANDA,4770,17,2,False,Pop,0.11,0.0,False
+247282,Emmerson Nogueira,31123,16,2,False,Pop,0.35,0.0,False
+8704330,Overdriver Duo,75281,74,2,False,Pop,0.08,0.0,False
+1303597,Acoustix,3660,25,2,False,Pop,0.0,0.0,False
+1384537,Leo Mancini,533,26,2,False,Pop,0.12,0.0,False
+1399751,Danni Carlos,10789,6,2,False,Rock,0.29,0.0,False
+5251851,Luana Camarah,28931,44,2,False,Alternatív,0.31,0.0,False
+6412444,Ivan Barreto,754,3,2,False,R&B,0.0,0.0,False
+15229597,Isabella Arantes,53,14,2,False,Brazil zene,0.13,0.0,False
+533701,Marianna Leporace,1369,22,2,False,Brazil zene,0.39,0.0,False
+4890723,André & Kadu,745,2,2,False,Brazil zene,0.33,0.0,False
+249983452,Acoustic N' Roll,276,4,2,False,Pop,0.2,0.0,False
+11001466,Dino Fonseca,31286,36,2,False,Rock,0.0,0.0,False
+50414452,RÁAE,163,22,2,False,Pop,0.22,0.0,False
+1003280,Tyler Ward,89567,244,2,False,Ismeretlen,0.0,0.0,False
+2722271,Maddi Jane,90372,57,2,False,Pop,0.0,0.0,False
+484979,Hannah Trigwell,12446,38,2,False,Pop,0.0,0.0,False
+16775,Matt White,4025,58,2,False,Pop,0.0,0.0,False
+4419657,Nate Ruess,28515,5,2,False,Alternatív,0.0,0.0,False
+247378,Kris Allen,71512,25,2,False,Rock,0.0,0.0,False
+171070,Brendan James,1477,29,2,False,Pop,0.0,0.0,False
+869422,Scars On 45,1663,13,2,False,Alternatív,0.0,0.0,False
+326,Augustana,28734,34,2,False,Rock,0.0,0.0,False
+135216,The Rescues,2112,10,2,False,Alternatív,0.0,0.0,False
+152199,Unkle Bob,1290,15,2,False,Rock,0.0,0.0,False
+4185682,Tim Gallagher,626,27,2,False,Ismeretlen,0.0,0.0,False
+141359972,Bella Taylor Smith,570,22,2,False,Pop,0.0,0.0,False
+5777727,David Gerard Lawrence,32,12,2,False,Folk,0.0,0.0,False
+58110602,Luke Silva,2158,45,2,False,Pop,0.0,0.0,False
+10784998,Jennifer Owens,1093,80,2,False,Pop,0.0,0.0,False
+75561,Tom Ball,776,19,2,False,Pop,0.0,0.0,False
+61936672,Nightbirde,4248,22,2,False,Pop,0.04,0.0,False
+6807249,Johnny Manuel,1220,18,2,False,Pop,0.0,0.0,False
+6944765,Samantha Harvey,74055,37,2,False,Pop,0.0,0.0,False
+15197489,Thunderstorm Artis,634,34,2,False,Pop,0.0,0.0,False
+9733236,Brian Justin Crum,2699,20,2,False,Pop,0.0,0.0,False
+11530197,Ryann Darling,308,10,2,False,Pop,0.0,0.0,False
+1218851,Pia Toscano,6480,15,2,False,Pop,0.0,0.0,False
+5371927,Loren Allred,18658,13,2,False,Pop,0.0,0.0,False
+5626,Delta Goodrem,31376,70,2,False,Pop,0.0,0.0,False
+10108490,Josh Daniel,2579,28,2,False,Ismeretlen,0.08,0.0,False
+7189214,Sons of Serendip,492,20,2,False,Pop,0.0,0.0,False
+12789,Jennifer Love Hewitt,14583,8,2,False,Pop,0.0,0.0,False
+7864136,Matt Bloyd,1694,41,2,False,Pop,0.0,0.0,False
+16952,Little Dragon,80049,58,2,False,Elektronikus zene,0.0,0.0,False
+5888103,Elder Island,6320,48,2,False,Elektronikus zene,0.0,0.0,False
+1380470,Maribou State,22863,41,2,False,Elektronikus zene,0.0,0.0,False
+159798,Ménage à trois,2360,22,2,False,Alternatív,0.09,0.0,False
+10111220,Otzeki,4836,29,2,False,Elektronikus zene,0.0,0.0,False
+369512,Kindness,7849,17,2,False,Alternatív,0.0,0.0,False
+1021634,Tora,8453,46,2,False,Elektronikus zene,0.0,0.0,False
+1216895,Summer Heart,7314,51,2,False,Elektronikus zene,0.04,0.0,False
+398769,SBTRKT,163915,33,2,False,Elektronikus zene,0.0,0.0,False
+10008812,Duñe,4426,21,2,False,Alternatív,0.0,0.0,False
+298968,Bibio,54729,61,2,False,Alternatív,0.0,0.0,False
+6742693,Klyne,3857,15,2,False,Elektronikus zene,0.0,0.0,False
+5256518,Garden City Movement,6026,46,2,False,Alternatív,0.04,0.0,False
+390200,Toro Y Moi,60228,45,2,False,Alternatív,0.0,0.0,False
+4982030,"Astronauts, Etc.",1842,13,2,False,Rock,0.0,0.0,False
+1011659,Jaakko Eino Kalevi,4710,23,2,False,Alternatív,0.08,0.0,False
+372631,Washed Out,42341,23,2,False,Elektronikus zene,0.04,0.0,False
+257971,The Invisible,2291,32,2,False,Elektronikus zene,0.0,0.0,False
+7688770,HÆLOS,9217,15,2,False,Elektronikus zene,0.0,0.0,False
+12904161,Yndi,1453,20,2,False,Alternatív,0.1,0.0,False
+261212,The xx,1107596,21,2,False,Alternatív,0.0,0.0,False
+4993003,RY X,67814,60,2,False,Alternatív,0.08,0.0,False
+372670,Active Child,10410,19,2,False,Alternatív,0.0,0.0,False
+2710661,Oscar and the Wolf,59653,47,2,False,Pop,0.0,0.0,False
+1635714,Chet Faker,212829,32,2,False,Elektronikus zene,0.0,0.0,False
+3599891,Barbarossa,5451,12,2,False,Alternatív,0.0,0.0,False
+522468,How to dress well,12333,20,2,False,Elektronikus zene,0.05,0.0,False
+5510914,The Acid,64685,13,2,False,Alternatív,0.0,0.0,False
+3676711,Douglas Dare,4305,17,2,False,Alternatív,0.0,0.0,False
+146333,James Vincent McMorrow,53528,63,2,False,Alternatív,0.0,0.0,False
+1454069,Beacon,7091,52,2,False,Alternatív,0.0,0.0,False
+5042312,Lo-Fang,16453,36,2,False,Alternatív,0.0,0.0,False
+9452384,Fhin,7602,31,2,False,Elektronikus zene,0.08,0.0,False
+824491,Tusks,1568,48,2,False,Alternatív,0.0,0.0,False
+3607571,Thomas Azier,18781,26,2,False,Alternatív,0.0,0.0,False
+5234868,Elliot Moss,18111,33,2,False,Alternatív,0.0,0.0,False
+4787335,Arthur Beatrice,6221,6,2,False,Alternatív,0.0,0.0,False
+4122265,Last Lynx,4157,9,2,False,Pop,0.0,0.0,False
+4540482,Denai Moore,7610,12,2,False,Alternatív,0.0,0.0,False
+1623102,Snakadaktal,6545,8,2,False,Alternatív,0.0,0.0,False
+7358500,Klangstof,2993,26,2,False,Alternatív,0.0,0.0,False
+4324753,Say Lou Lou,22922,25,2,False,Pop,0.04,0.0,False
+6303820,Kwamie Liv,10061,21,2,False,Pop,0.05,0.0,False
+1042517,Nick Murphy,9610,16,2,False,Elektronikus zene,0.0,0.0,False
+4643392,Kid Wise,16003,13,2,False,Pop,0.0,0.0,False
+5595322,Sarh,5974,4,2,False,Alternatív,0.0,0.0,False
+6306824,HONNE,34627,59,2,False,Alternatív,0.0,0.0,False
+10218968,Tash Sultana,112718,42,2,False,Alternatív,0.0,0.0,False
+2340111,Rhye,62399,36,2,False,Elektronikus zene,0.0,0.0,False
+304572,Shura,20747,25,2,False,Alternatív,0.0,0.0,False
+524592,Jack Garratt,25901,43,2,False,Alternatív,0.0,0.0,False
+405743,TENDER,8864,48,2,False,Alternatív,0.0,0.0,False
+3629721,Hundred Waters,9422,16,2,False,Elektronikus zene,0.0,0.0,False
+6814751,Zola Blood,3686,31,2,False,Elektronikus zene,0.0,0.0,False
+7476298,Faces on TV,1712,15,2,False,Pop,0.0,0.0,False
+65358,Souls,2084,22,2,False,Elektronikus zene,0.04,0.0,False
+148294,Turtle,754,196,2,False,Rap/Hip Hop,0.0,0.0,False
+5719208,Dead Sea,1183,5,2,False,Alternatív,0.0,0.0,False
+1517179,POLIÇA,19414,21,2,False,Alternatív,0.0,0.0,False
+502968,houses,3448,18,2,False,Rock,0.0,0.0,False
+4440828,Ghost Loft,2673,35,2,False,Alternatív,0.0,0.0,False
+82129,Sóley,37609,80,2,False,Alternatív,0.15,0.0,False
+5316226,Black Lilys,5344,19,2,False,Alternatív,0.1,0.0,False
+178452,Dillon,24071,21,2,False,Elektronikus zene,0.0,0.0,False
+4803905,Tout Va Bien,2527,32,2,False,Pop,0.04,0.0,False
+4295357,Astronauts,1118,31,2,False,R&B,0.04,0.0,False
+4204,Sarah Blasko,15560,32,2,False,Pop,0.0,0.0,False
+256621,CHAMPS,3562,50,2,False,Rap/Hip Hop,0.12,0.0,False
+508837,Dan San,6507,14,2,False,Pop,0.0,0.0,False
+1116610,Cloud Boat,2319,13,2,False,Elektronikus zene,0.07,0.0,False
+4083426,Robots Don't Sleep,1927,2,2,False,Elektronikus zene,0.0,0.0,False
+1450530,Sun Glitters,6360,83,2,False,Elektronikus zene,0.0,0.0,False
+124448,ARMS AND SLEEPERS,6921,100,2,False,Elektronikus zene,0.0,0.0,False
+1458448,Kyson,3510,55,2,False,Rap/Hip Hop,0.0,0.0,False
+1709547,Slow Magic,19387,69,2,False,Elektronikus zene,0.0,0.0,False
+562102,Teen Daze,5775,66,2,False,Elektronikus zene,0.0,0.0,False
+63750,Tycho,96739,65,2,False,Elektronikus zene,0.0,0.0,False
+475840,Tom Day,6438,56,2,False,Elektronikus zene,0.0,0.0,False
+436581,Phaeleh,15106,41,2,False,Elektronikus zene,0.0,0.0,False
+375308,Emancipator,47594,58,2,False,Elektronikus zene,0.0,0.0,False
+1433526,Ambassadeurs,2101,22,2,False,Elektronikus zene,0.0,0.0,False
+282473,Gold Panda,39812,39,2,False,Elektronikus zene,0.04,0.0,False
+562103,Blackbird Blackbird,13306,34,2,False,Elektronikus zene,0.0,0.0,False
+11288384,IHF,1424,21,2,False,Elektronikus zene,0.0,0.0,False
+1592914,MMOTHS,4176,6,2,False,Elektronikus zene,0.0,0.0,False
+608,Zero 7,184031,57,2,False,Elektronikus zene,0.0,0.0,False
+1572,Télépopmusik,117958,39,2,False,Elektronikus zene,0.12,0.0,False
+817174,Little People,8341,21,2,False,Elektronikus zene,0.0,0.0,False
+8980,Yppah,6472,35,2,False,Elektronikus zene,0.0,0.0,False
+6118,Kid Loco,16596,55,2,False,Elektronikus zene,0.08,0.0,False
+154122,Shigeto,12945,20,2,False,Elektronikus zene,0.0,0.0,False
+1666109,Long Arm,2898,14,2,False,Elektronikus zene,0.0,0.0,False
+2044,Tosca,30208,58,2,False,Elektronikus zene,0.0,0.0,False
+1690,Lemon Jelly,11312,8,2,False,Elektronikus zene,0.0,0.0,False
+1207749,Lapalux,23397,21,2,False,Elektronikus zene,0.0,0.0,False
+995886,Hidden Orchestra,12502,33,2,False,Elektronikus zene,0.0,0.0,False
+984405,Synkro,5804,72,2,False,Elektronikus zene,0.0,0.0,False
+12362,Fila Brazillia,5776,27,2,False,Elektronikus zene,0.0,0.0,False
+6635,The Dining Rooms,7245,44,2,False,Elektronikus zene,0.0,0.0,False
+1154879,Lianne La Havas,109791,38,2,False,Alternatív,0.0,0.0,False
+369553,Andreya Triana,24829,34,2,False,Pop,0.0,0.0,False
+4964591,Rosie Lowe,6554,34,2,False,Alternatív,0.0,0.0,False
+5328949,Son Little,14139,31,2,False,Alternatív,0.0,0.0,False
+134195,Jono McCleery,4714,44,2,False,Alternatív,0.0,0.0,False
+4059799,Laura Mvula,24146,33,2,False,Pop,0.0,0.0,False
+9707482,Her,50282,8,2,False,Alternatív,0.0,0.0,False
+252957,Quadron,9433,4,2,False,Alternatív,0.0,0.0,False
+4526,Jamie Lidell,26036,39,2,False,Alternatív,0.0,0.0,False
+1998,Thomas Dybdahl,6348,59,2,False,Pop,0.0,0.0,False
+7391896,Ady Suleiman,5904,37,2,False,Alternatív,0.0,0.0,False
+5333945,Lou Berry,811,8,2,False,R&B,0.0,0.0,False
+5057226,Izzy Bizu,51030,73,2,False,Dance,0.0,0.0,False
+9203662,Sara Hartman,12050,19,2,False,Alternatív,0.05,0.0,False
+1028480,VAULTS,11082,18,2,False,Alternatív,0.0,0.0,False
+1424671,Ms Mr,43997,10,2,False,Alternatív,0.0,0.0,False
+4407267,Haerts,6191,23,2,False,Alternatív,0.0,0.0,False
+1038247,Fractures,3338,110,2,False,Elektronikus zene,0.0,0.0,False
+4365847,Cathedrals,3936,18,2,False,Alternatív,0.0,0.0,False
+1034268,Indiana,6536,96,2,False,Rock,0.08,0.0,False
+648314,Gems,2143,47,2,False,Alternatív,0.0,0.0,False
+4086548,Alice Jemima,1950,24,2,False,Alternatív,0.0,0.0,False
+4690986,TAUR,903,32,2,False,Rap/Hip Hop,0.0,0.0,False
+8186076,Postaal,14006,5,2,False,Elektronikus zene,0.0,0.0,False
+6174244,Glimmer of Blooms,3193,39,2,False,Alternatív,0.0,0.0,False
+5621067,Ben Khan,9155,11,2,False,Alternatív,0.0,0.0,False
+5431431,Brika,673,6,2,False,Alternatív,0.0,0.0,False
+7537230,Jarryd James,4778,12,2,False,Pop,0.08,0.0,False
+429463,Form,453,24,2,False,Alternatív,0.0,0.0,False
+522977,Haute,4938,14,2,False,Dance,0.0,0.0,False
+7923178,Saux,491,46,2,False,Rap/Hip Hop,0.19,0.0,False
+5523199,La Mar,1237,33,2,False,Rap/Hip Hop,0.0,0.0,False
+1672002,Highasakite,6308,42,2,False,Pop,0.0,0.0,False
+1672448,Rae Morris,12513,50,2,False,Ismeretlen,0.0,0.0,False
+5290062,Charlotte OC,5888,34,2,False,Pop,0.0,0.0,False
+300490,Frida Sundemo,4282,24,2,False,Pop,0.0,0.0,False
+453060,Kaleida,10104,22,2,False,Elektronikus zene,0.0,0.0,False
+12221636,Blanche,3333,12,2,False,Pop,0.0,0.0,False
+4336474,Seinabo Sey,44465,40,2,False,Alternatív,0.08,0.0,False
+4845966,flora cash,29385,54,2,False,Alternatív,0.0,0.0,False
+2917,Sébastien Schuller,7740,8,2,False,Alternatív,0.11,0.0,False
+5026813,WE ARE MATCH,9431,6,2,False,Alternatív,0.0,0.0,False
+363893,Martin Mey,2606,10,2,False,Alternatív,0.0,0.0,False
+1481,Husky Rescue,4450,26,2,False,Elektronikus zene,0.04,0.0,False
+1620518,Pegase,8221,19,2,False,Alternatív,0.0,0.0,False
+6202786,Burning Peacocks,2692,3,2,False,Alternatív,0.25,0.0,False
+5392607,Holy Two,4387,7,2,False,Pop,0.0,0.0,False
+788735,Mohini Geisweiller,3017,3,2,False,Elektronikus zene,0.0,0.0,False
+1206379,Pale Grey,2138,23,2,False,Alternatív,0.0,0.0,False
+4518,Au Revoir Simone,15958,17,2,False,Alternatív,0.0,0.0,False
+1704614,The Magnetic North,2187,2,2,False,Rock,0.0,0.0,False
+72291,El Perro Del Mar,7047,13,2,False,Alternatív,0.0,0.0,False
+2814801,Stubborn Heart,3004,14,2,False,Elektronikus zene,0.0,0.0,False
+63986,NOSAJ THING,27352,39,2,False,Elektronikus zene,0.0,0.0,False
+1282038,Portico,4701,24,2,False,Alternatív,0.04,0.0,False
+399254,Kid A,1130,6,2,False,Elektronikus zene,0.0,0.0,False
+8318,Funkstörung,1717,9,2,False,Elektronikus zene,0.2,0.0,False
+15207,Darkstar,4722,28,2,False,Alternatív,0.0,0.0,False
+1016195,Ben Cocks,3585,10,2,False,Pop,0.0,0.0,False
+14540895,Coco Bans,1735,23,2,False,Pop,0.0,0.0,False
+7627942,Sonnfjord,739,5,2,False,Pop,0.0,0.0,False
+6689505,Ana Zimmer,2002,7,2,False,Elektronikus zene,0.0,0.0,False
+9522380,Royaume,1141,5,2,False,Alternatív,0.0,0.0,False
+5498721,Lanks,1198,43,2,False,Elektronikus zene,0.0,0.0,False
+5505813,St. South,1727,30,2,False,Alternatív,0.0,0.0,False
+1590029,Mooryc,3025,10,2,False,Elektronikus zene,0.0,0.0,False
+4949652,Solomon Grey,2368,42,2,False,Elektronikus zene,0.04,0.0,False
+329955,Emika,13062,88,2,False,Elektronikus zene,0.0,0.0,False
+58034,Cyesm,6196,27,2,False,Elektronikus zene,0.04,0.0,False
+113577,Lulu Rouge,7039,9,2,False,Elektronikus zene,0.0,0.0,False
+4427082,Emile Haynie,2387,2,2,False,Alternatív,0.0,0.0,False
+417219,Lanterns on the Lake,4377,22,2,False,Alternatív,0.0,0.0,False
+1380950,Majical Cloudz,5211,11,2,False,Alternatív,0.0,0.0,False
+4313316,GRIEFJOY,10445,7,2,False,Alternatív,0.0,0.0,False
+1445472,Citizens!,21312,16,2,False,Alternatív,0.0,0.0,False
+7689180,Aloha Orchestra,3069,4,2,False,Alternatív,0.0,0.0,False
+5225115,Ruby Cube,2470,4,2,False,Alternatív,0.0,0.0,False
+147773,Gush,34310,15,2,False,Alternatív,0.0,0.0,False
+5391719,All We Are,5757,30,2,False,Alternatív,0.04,0.0,False
+4476160,Husbands,8450,24,2,False,Alternatív,0.0,0.0,False
+7008403,NZCA LINES,3369,13,2,False,Elektronikus zene,0.0,0.0,False
+82119,Sauvage,1404,26,2,False,Rap/Hip Hop,0.08,0.0,False
+84108,Equateur,2361,31,2,False,Elektronikus zene,0.04,0.0,False
+161891,James Yuill,4737,21,2,False,Elektronikus zene,0.0,0.0,False
+156628,Chateau Marmont,10351,6,2,False,Elektronikus zene,0.0,0.0,False
+391751,Is Tropical,26818,25,2,False,Alternatív,0.0,0.0,False
+467584,ALB,93154,7,2,False,Alternatív,0.0,0.0,False
+4794019,Pablo Nouvelle,13432,105,2,False,Elektronikus zene,0.0,0.0,False
+7117115,Ghost of Christmas,862,21,2,False,Alternatív,0.0,0.0,False
+10968796,Adrian Ström,4824,23,2,False,Elektronikus zene,0.04,0.0,False
+4048202,Superpoze,38347,22,2,False,Elektronikus zene,0.0,0.0,False
+2555991,Clement Bazin,6344,27,2,False,Elektronikus zene,0.04,0.0,False
+11423596,Leska,395,9,2,False,Elektronikus zene,0.0,0.0,False
+1211399,Clem Beatz,8046,26,2,False,Elektronikus zene,0.04,0.0,False
+5695580,Antoine Malye,837,12,2,False,Elektronikus zene,0.0,0.0,False
+11678199,Seth XVI,2643,15,2,False,Elektronikus zene,0.0,0.0,False
+13940807,FORM,1427,12,2,False,Elektronikus zene,0.08,0.0,False
+60224732,Cospe,732,39,2,False,Elektronikus zene,0.0,0.0,False
+8780006,Mount Dreams,822,2,2,False,Elektronikus zene,0.33,0.0,False
+10489587,Kultur,2196,15,2,False,Elektronikus zene,0.0,0.0,False
+4979065,Dawn Golden,3539,6,2,False,Elektronikus zene,0.0,0.0,False
+7295454,Vallis Alps,4091,21,2,False,Elektronikus zene,0.0,0.0,False
+765819,Owl Eyes,5937,21,2,False,Pop,0.05,0.0,False
+1188108,Alpines,4699,33,2,False,Elektronikus zene,0.0,0.0,False
+9288,Fekete Vonat,993,7,2,False,Pop,0.75,1.0,True
+1514308,Agnes Vanilla,1448,4,2,False,Pop,0.8,1.0,True
+7780,Tóth Gabi,35178,14,2,False,Pop,0.93,1.0,True
+182029757,Kiss Kevin,194,13,2,False,Pop,0.57,1.0,True
+197108637,Moriones,337,22,2,False,Pop,0.39,1.0,True
+13167869,Misshmusic,25087,21,2,False,Rap/Hip Hop,0.59,1.0,True
+5432513,Babe Rainbow,7951,40,2,False,Alternatív,0.0,0.0,False
+2758701,Kingswood,1538,26,2,False,Rock,0.04,0.0,False
+49908462,THE GROGANS,1154,27,2,False,Alternatív,0.0,0.0,False
+75230202,Great Gable,958,36,2,False,Alternatív,0.0,0.0,False
+9962076,Dope Lemon,29239,21,2,False,Alternatív,0.0,0.0,False
+13009147,Mako Road,3995,9,2,False,Alternatív,0.0,0.0,False
+413509,The Growlers,32180,34,2,False,Alternatív,0.0,0.0,False
+9637404,Spooky Mansion,571,24,2,False,Alternatív,0.0,0.0,False
+9237208,Leif Erikson,338,14,2,False,Alternatív,0.0,0.0,False
+6992335,The Nude Party,1544,18,2,False,Alternatív,0.05,0.0,False
+13249087,Marlin's Dreaming,496,18,2,False,Alternatív,0.0,0.0,False
+125098862,Worries And Other Plants,354,40,2,False,Alternatív,0.0,0.0,False
+4010691,L.A. Salami,2868,41,2,False,Alternatív,0.0,0.0,False
+394741,The Bright Light Social Hour,1868,26,2,False,Alternatív,0.0,0.0,False
+2582111,Calvin Love,501,24,2,False,Alternatív,0.04,0.0,False
+10846672,Low Hum,3099,39,2,False,Alternatív,0.04,0.0,False
+13281065,Mild Orange,12460,23,2,False,Alternatív,0.0,0.0,False
+4131555,Febueder,1310,32,2,False,Alternatív,0.12,0.0,False
+10135602,Jadu Heart,5152,27,2,False,Alternatív,0.0,0.0,False
+4939491,Szymon,1291,58,2,False,Alternatív,0.0,0.0,False
+7892832,Westerman,2649,34,2,False,Alternatív,0.0,0.0,False
+91978672,Delachute,374,15,2,False,Alternatív,0.0,0.0,False
+6785781,Coals,1503,24,2,False,Alternatív,0.0,0.0,False
+14923439,Silicon Estate,801,7,2,False,Rock,0.0,0.0,False
+524675,Still Corners,31623,28,2,False,Alternatív,0.0,0.0,False
+165223,Nice Guys,1544,37,2,False,Alternatív,0.0,0.0,False
+66258182,Moon Monsoon,461,1,2,False,Alternatív,0.0,0.0,False
+150585582,Bulgarian Cartrader,891,17,2,False,Alternatív,0.0,0.0,False
+10351206,Oum Shatt,1105,7,2,False,Alternatív,0.0,0.0,False
+10300962,Warhaus,17959,25,2,False,Alternatív,0.0,0.0,False
+12141298,Pressyes,297,20,2,False,Alternatív,0.0,0.0,False
+6198480,Gizmo Varillas,4461,54,2,False,Ismeretlen,0.08,0.0,False
+12985865,J.Bernardt,735,15,2,False,Alternatív,0.0,0.0,False
+1033763,Sharktank,1181,26,2,False,Alternatív,0.0,0.0,False
+869752,Karen O,17351,19,2,False,Alternatív,0.0,0.0,False
+9815362,Anna Erhard,639,21,2,False,Alternatív,0.0,0.0,False
+5522772,Leyya,2084,16,2,False,Alternatív,0.0,0.0,False
+173973427,Cousines like Shit,350,12,2,False,Alternatív,0.0,0.0,False
+10713401,Little Element,339,13,2,False,Alternatív,0.0,0.0,False
+1545092,Steaming Satellites,2586,15,2,False,Alternatív,0.0,0.0,False
+87633292,Aze,108,13,2,False,Alternatív,0.0,0.0,False
+1389120,San Cisco,24275,33,2,False,Alternatív,0.0,0.0,False
+2828881,The Jungle Giants,20719,45,2,False,Alternatív,0.0,0.0,False
+1690334,Dan Croll,29081,22,2,False,Alternatív,0.0,0.0,False
+299044,Generationals,9329,24,2,False,Alternatív,0.0,0.0,False
+75926,Born Ruffians,8326,43,2,False,Alternatív,0.0,0.0,False
+208181,Coconut Records,12376,4,2,False,Alternatív,0.0,0.0,False
+8378930,Jr Jr,1314,61,2,False,Alternatív,0.12,0.0,False
+131715,Ra Ra Riot,16111,33,2,False,Alternatív,0.0,0.0,False
+420337,Kakkmaddafakka,31598,48,2,False,Alternatív,0.0,0.0,False
+5330525,Ages and Ages,2035,12,2,False,Alternatív,0.0,0.0,False
+298129,Little Comets,15503,30,2,False,Alternatív,0.0,0.0,False
+335524,Cloud Control,8277,15,2,False,Rock,0.0,0.0,False
+8388,Dr. Dog,12274,28,2,False,Alternatív,0.0,0.0,False
+355449,Hotel Eden,306,8,2,False,Pop,0.0,0.0,False
+808275,Yellow Ostrich,3506,26,2,False,Alternatív,0.0,0.0,False
+184624,Future Generations,1014,23,2,False,Alternatív,0.0,0.0,False
+181878,Portugal. The Man,140661,98,2,False,Alternatív,0.0,0.0,False
+4097761,Teleman,7044,33,2,False,Alternatív,0.04,0.0,False
+17135,Yeasayer,33238,19,2,False,Alternatív,0.0,0.0,False
+298954,Wild Beasts,28080,25,2,False,Alternatív,0.0,0.0,False
+442532,Mini Mansions,8506,15,2,False,Alternatív,0.0,0.0,False
+326101,Surfer Blood,8169,22,2,False,Alternatív,0.0,0.0,False
+75781,Vampire Weekend,476235,25,2,False,Alternatív,0.0,0.0,False
+1340,The Shins,94402,27,2,False,Alternatív,0.0,0.0,False
+1274,Shout Out Louds,12908,39,2,False,Alternatív,0.0,0.0,False
+6461519,Fellini Félin,3095,21,2,False,Alternatív,0.14,0.0,False
+1445053,B77,1178,13,2,False,Elektronikus zene,0.0,0.0,False
+6760749,Camel Power Club,8444,28,2,False,Alternatív,0.08,0.0,False
+1598930,STRFKR,23097,32,2,False,Alternatív,0.0,0.0,False
+1266657,Cid Rim,1616,43,2,False,Alternatív,0.08,0.0,False
+6574205,Gengahr,4764,38,2,False,Alternatív,0.0,0.0,False
+4223499,Buvette,2210,23,2,False,Alternatív,0.0,0.0,False
+9191114,Hearts Hearts,250,36,2,False,Alternatív,0.0,0.0,False
+16935,Dirty Projectors,17783,40,2,False,Alternatív,0.0,0.0,False
+13760,Grizzly Bear,106814,20,2,False,Alternatív,0.0,0.0,False
+7392602,Slum Sociable,664,14,2,False,Alternatív,0.0,0.0,False
+1606874,Vacationer,2473,13,2,False,Alternatív,0.0,0.0,False
+411895,Woods,7483,39,2,False,Alternatív,0.0,0.0,False
+1610524,Jagwar Ma,18935,19,2,False,Alternatív,0.0,0.0,False
+317793,The Phoenix Foundation,2079,22,2,False,Alternatív,0.0,0.0,False
+8552056,Campdogzz,360,5,2,False,Alternatív,0.0,0.0,False
+1615199,Lipka,1274,49,2,False,Pop,0.0,0.0,False
+8742968,Joon Moon,2008,7,2,False,Pop,0.0,0.0,False
+13565285,LUI HILL,570,26,2,False,Alternatív,0.0,0.0,False
+4044715,Sinkane,6926,22,2,False,Alternatív,0.09,0.0,False
+5478681,Animali,2306,10,2,False,Alternatív,0.0,0.0,False
+4709289,Jesper Munk,9940,17,2,False,Alternatív,0.0,0.0,False
+132617,Clara Luzia,2085,31,2,False,Pop,0.0,0.0,False
+7810390,Marco Kleebauer,116,30,2,False,Alternatív,0.0,0.0,False
+4071798,Matija,339,127,2,False,Elektronikus zene,0.0,0.0,False
+261836511,Helmut,74,10,2,False,Alternatív,0.0,0.0,False
+10511207,Lion Sphere,760,12,2,False,Alternatív,0.0,0.0,False
+5103651,Sophia Kennedy,1476,10,2,False,Alternatív,0.0,0.0,False
+286504,Bonaparte,19141,53,2,False,Alternatív,0.04,0.0,False
+390660,FM Belfast,11520,15,2,False,Alternatív,0.06,0.0,False
+10884882,Wargirl,469,17,2,False,Alternatív,0.06,0.0,False
+68275542,Sparkling,622,29,2,False,Alternatív,0.0,0.0,False
+54237352,Luca Malina,102,12,2,False,Pop,0.08,0.0,False
+6854187,Ankathie Koi,423,16,2,False,Pop,0.0,0.0,False
+6455177,DBFC,3677,10,2,False,Alternatív,0.0,0.0,False
+1659409,Gomina,2098,11,2,False,Alternatív,0.0,0.0,False
+74858,Baio,3616,18,2,False,Alternatív,0.05,0.0,False
+9040,Just Jack,25853,49,2,False,Pop,0.0,0.0,False
+13569,YACHT,10498,49,2,False,Elektronikus zene,0.0,0.0,False
+5932707,Shamir,12518,49,2,False,Rap/Hip Hop,0.04,0.0,False
+168146,Foxtrott,1400,22,2,False,Elektronikus zene,0.0,0.0,False
+171724,Concorde,6021,20,2,False,Alternatív,0.0,0.0,False
+454774,Toys,2344,19,2,False,Elektronikus zene,0.0,0.0,False
+1300753,Childhood,4889,36,2,False,Rock,0.0,0.0,False
+1382095,Gardens & Villa,2900,16,2,False,Rock,0.0,0.0,False
+389821,Twin Shadow,21066,42,2,False,Alternatív,0.0,0.0,False
+430185,Porches,4709,23,2,False,Alternatív,0.0,0.0,False
+1438958,Broncho,4789,14,2,False,Alternatív,0.0,0.0,False
+13474625,Boy Azooga,861,9,2,False,Alternatív,0.0,0.0,False
+396794,Real Estate,39824,20,2,False,Alternatív,0.0,0.0,False
+225764835,Alaskalaska,295,14,2,False,Alternatív,0.0,0.0,False
+11787877,Superorganism,14340,24,2,False,Alternatív,0.0,0.0,False
+1059486,Unknown Mortal Orchestra,46880,35,2,False,Alternatív,0.04,0.0,False
+8528996,Tempesst,2193,21,2,False,Alternatív,0.0,0.0,False
+13907191,pizzagirl,773,9,2,False,Pop,0.0,0.0,False
+11631603,Ryder the Eagle,809,3,2,False,Alternatív,0.0,0.0,False
+5891547,Brace! Brace!,310,5,2,False,Alternatív,0.0,0.0,False
+13728129,Lesneu,922,13,2,False,Pop,0.14,0.0,False
+5118669,Louis Jucker,628,19,2,False,Folk,0.0,0.0,False
+10283012,Le SuperHomard,1332,30,2,False,Alternatív,0.0,0.0,False
+13239623,Sons of Raphael,613,5,2,False,Alternatív,0.17,0.0,False
+12624455,Jelly Crystal,135,31,2,False,Alternatív,0.0,0.0,False
+51782992,JW Francis,957,39,2,False,Alternatív,0.0,0.0,False
+13153245,Dana Gavanski,772,21,2,False,Alternatív,0.0,0.0,False
+62636402,La Battue,672,14,2,False,Alternatív,0.0,0.0,False
+185998757,Hayden Besswood,325,4,2,False,Pop,0.2,0.0,False
+126873392,ALIAS,474,15,2,False,Alternatív,0.0,0.0,False
+63734,Jeremy Jay,2387,28,2,False,Ismeretlen,0.0,0.0,False
+1189325,Petit Fantôme,5410,9,2,False,Alternatív,0.0,0.0,False
+464313,Anemone,844,167,2,False,Alternatív,0.08,0.0,False
+14260137,En Attendant Ana,2241,12,2,False,Alternatív,0.0,0.0,False
+1457663,Part Company,3124,5,2,False,Pop,0.0,0.0,False
+12787417,Keep Dancing Inc,1252,15,2,False,Alternatív,0.0,0.0,False
+8432834,Skegss,8908,32,2,False,Alternatív,0.0,0.0,False
+273087,Twin Peaks,5994,22,2,False,Alternatív,0.04,0.0,False
+13585411,Surf Trash,329,26,2,False,Rock,0.04,0.0,False
+4933909,Mystic Braves,5964,21,2,False,Rock,0.05,0.0,False
+6017896,Hockey Dad,3880,8,2,False,Alternatív,0.11,0.0,False
+69466012,Liz Cooper,658,27,2,False,Alternatív,0.0,0.0,False
+393240,Rubblebucket,2679,28,2,False,Alternatív,0.0,0.0,False
+557023,Vanilla Gorilla,1311,12,2,False,Alternatív,0.0,0.0,False
+9811866,Verge Collection,206,17,2,False,Alternatív,0.0,0.0,False
+7565532,Munya,1525,83,2,False,Pop,0.0,0.0,False
+10174952,Bay Ledges,1100,41,2,False,Alternatív,0.0,0.0,False
+10675125,Tim Atlas,1462,51,2,False,Alternatív,0.12,0.0,False
+10615665,Video Age,1305,9,2,False,Alternatív,0.0,0.0,False
+5489139,Yumi Zouma,8385,37,2,False,Alternatív,0.0,0.0,False
+12763039,Hector Gachan,1722,17,2,False,Alternatív,0.0,0.0,False
+4407790,Tim Ayre,482,21,2,False,Alternatív,0.0,0.0,False
+11176080,Yellow Days,31278,39,2,False,Alternatív,0.0,0.0,False
+14028691,Kainalu,878,21,2,False,Elektronikus zene,0.0,0.0,False
+12099282,Alfie Templeman,8698,29,2,False,Alternatív,0.0,0.0,False
+8072609,Magic City Hippies,2549,40,2,False,Alternatív,0.0,0.0,False
+7028849,Kowloon,1245,33,2,False,Alternatív,0.0,0.0,False
+62273242,Meltt,3445,41,2,False,Alternatív,0.0,0.0,False
+14934849,Tommy Newport,1608,27,2,False,Alternatív,0.0,0.0,False
+72289472,Butter Bath,509,30,2,False,Alternatív,0.0,0.0,False
+7421264,Nick Leng,1166,25,2,False,Alternatív,0.0,0.0,False
+9560068,Goth Babe,4602,36,2,False,Alternatív,0.0,0.0,False
+8786,Tokyo Police Club,18845,25,2,False,Alternatív,0.0,0.0,False
+257449,Peace,16232,19,2,False,Alternatív,0.0,0.0,False
+1279,OK Go,86512,35,2,False,Alternatív,0.0,0.0,False
+983070,Matt and Kim,15836,33,2,False,Alternatív,0.0,0.0,False
+4369447,Blaenavon,3066,26,2,False,Alternatív,0.0,0.0,False
+157701,Everything Everything,33847,50,2,False,Alternatív,0.0,0.0,False
+389582,Maps & Atlases,4012,12,2,False,Alternatív,0.0,0.0,False
+6342036,Ultimate Painting,2093,8,2,False,Alternatív,0.0,0.0,False
+4325244,Jacco Gardner,12539,9,2,False,Rock,0.0,0.0,False
+497937,The Soundcarriers,1095,7,2,False,Alternatív,0.0,0.0,False
+12529958,The Surfing Magazines,349,10,2,False,Alternatív,0.0,0.0,False
+3130391,Foxygen,18863,13,2,False,Alternatív,0.0,0.0,False
+3641381,Matthew E. White,5184,17,2,False,Alternatív,0.0,0.0,False
+356944,bigott,6049,29,2,False,Alternatív,0.04,0.0,False
+1741,Electrelane,10999,11,2,False,Alternatív,0.0,0.0,False
+1295155,The Proper Ornaments,1796,15,2,False,Alternatív,0.0,0.0,False
+515494,ghostpoet,19027,31,2,False,Alternatív,0.04,0.0,False
+66267,Kelley Stoltz,1025,29,2,False,Alternatív,0.0,0.0,False
+8595586,EL VY,5537,7,2,False,Alternatív,0.0,0.0,False
+294752,Field Music,3917,29,2,False,Alternatív,0.0,0.0,False
+4334686,Flamingods,1330,24,2,False,Alternatív,0.0,0.0,False
+6014,Jim Noir,2010,22,2,False,Pop,0.0,0.0,False
+77830172,machinegum,781,2,2,False,Alternatív,0.0,0.0,False
+398371,Beach Fossils,31223,19,2,False,Alternatív,0.0,0.0,False
+173419697,Surf Hat,278,14,2,False,Alternatív,0.0,0.0,False
+1072923,GOOD MORNING,4482,27,2,False,Alternatív,0.0,0.0,False
+9918456,Mellah,240,8,2,False,Alternatív,0.0,0.0,False
+1380509,Dent May,12042,32,2,False,Alternatív,0.0,0.0,False
+11733067,Sun Room,1972,24,2,False,Alternatív,0.04,0.0,False
+10854245,Dehd,2862,11,2,False,Alternatív,0.0,0.0,False
+10883406,Ceramic Animal,780,15,2,False,Rock,0.0,0.0,False
+155874,MY BABY,7897,34,2,False,Alternatív,0.0,0.0,False
+1128734,Leopold and his Fiction,404,14,2,False,Alternatív,0.0,0.0,False
+11283576,Theo Lawrence & The Hearts,12051,44,2,False,Alternatív,0.04,0.0,False
+61302162,The Big Push,15585,10,2,False,Alternatív,0.0,0.0,False
+469130,Bonjah,1671,7,2,False,Alternatív,0.0,0.0,False
+6495271,Fantastic Negrito,19520,44,2,False,Rock,0.0,0.0,False
+2216621,Rilan & The Bombardiers,2648,28,2,False,Pop,0.0,0.0,False
+164071357,Hebron Shane,166,24,2,False,Pop,0.0,0.0,False
+1666750,The Bones of J.R. Jones,4810,39,2,False,Rock,0.0,0.0,False
+7463466,Cullah,331,17,2,False,Rap/Hip Hop,0.06,0.05,False
+132770,Karthago,1431,25,2,False,Rock,0.38,1.0,True
+6446998,P.Mobil,2930,40,2,False,Rock,0.77,1.0,True
+86,Tankcsapda,76019,37,2,False,Alternatív,0.65,1.0,True
+321613,Gábor Presser,836,9,2,False,Pop,0.9,1.0,True
+5393711,Kárpátia,11466,29,2,False,Rock,0.73,1.0,True
+91233132,Lord,43,17,2,False,Rock,0.5,1.0,True
+4082,Piramis,1779,14,2,False,Klasszikus,0.4,1.0,True
+263009,Kati Kovacs,548,14,2,False,Pop,0.67,1.0,True
+4192337,Balázs Fecó,1055,3,2,False,Pop,0.5,1.0,True
+82058802,Omega,236,64,2,False,Pop,0.54,0.95,True
+288477,Irigy Honaljmirigy,26502,27,3,False,Pop,0.88,1.0,True
+2584,Anima Sound System,8674,25,3,False,Pop,0.19,0.2,False
+5857176,Szeder,1056,24,3,False,Alternatív,0.64,1.0,True
+162794,Jim Murple Memorial,12096,19,3,False,Reggae,0.0,0.0,False
+10440,New York Ska-Jazz Ensemble,9324,35,3,False,Jazz,0.0,0.0,False
+3994461,Palya Bea,6779,42,3,False,Gyerekek,0.85,1.0,True
+142551,Dr. Ring-Ding & The Senior Allstars,716,1,3,False,Alternatív,0.0,0.0,False
+2876621,Biorobot,1026,3,3,False,Alternatív,0.5,1.0,True
+64307472,Lázár tesók,113,13,3,False,Alternatív,1.0,1.0,True
+2252491,Kistehén,2594,11,3,False,Alternatív,0.75,1.0,True
+14814623,LMEN PRALA,3004,27,3,False,Rap/Hip Hop,0.27,0.95,True
+63883972,Mario,1465,90,3,False,Pop,0.69,1.0,True
+5400028,Essemm,44214,57,3,False,Rap/Hip Hop,0.42,0.85,True
+280721961,Fehér Krisztián,307,25,3,False,Pop,0.81,1.0,True
+9003008,G.W.M,18605,57,3,False,Rap/Hip Hop,0.46,1.0,True
+3729861,Nótár Mary,43549,58,3,False,Pop,0.69,1.0,True
+4520560,Dér Heni,3548,27,3,False,Pop,0.5,1.0,True
+7326452,AK26,42036,43,3,False,Rap/Hip Hop,0.5,1.0,True
+244797,Kasza Tibi,3465,12,3,False,Pop,0.69,1.0,True
+103563222,Dalfutár,211,47,3,False,Pop,0.96,1.0,True
+7031,Ossian,18955,53,3,False,Rock,0.88,0.9,True
+2671,Alvin és a Mókusok,9215,36,3,False,Alternatív,0.85,0.95,True
+4409219,Első Emelet,1135,18,3,False,Pop,0.68,1.0,True
+64872,Zoltán Erika,8670,13,3,False,Pop,0.71,1.0,True
+2119,Supernem,2808,10,3,False,Rock,0.45,1.0,True
+1511775,Korda György,975,16,3,False,Pop,0.76,1.0,True
+454417,Ámokfutók,1146,15,3,False,Pop,0.62,0.95,True
+66418,Császár Elõd,166,8,3,False,Pop,0.89,1.0,True
+97,Fiesta,1260,40,3,False,Pop,0.31,1.0,True
+4417213,4F-Club,98,7,3,False,Pop,0.5,1.0,True
+5511228,Kis Grófo,5342,24,3,False,Pop,0.68,1.0,True
+65289,Emergency House,314,7,3,False,Pop,0.62,0.95,True
+454484,Kozmix,2956,17,3,False,Pop,0.56,0.9,True
+6761563,Dj Szatmari,684,13,3,False,Elektronikus zene,0.71,0.9,True
+242206,AD Studio,802,9,3,False,Pop,0.2,1.0,True
+449111,Soho Party,317,13,3,False,Pop,0.64,0.85,True
+10410,Hip Hop Boyz,1081,8,3,False,Pop,0.11,0.95,True
+263019,Bergendy,138,2,3,False,Klasszikus,0.33,1.0,True
+4821636,BÓDI GUSZTI,1899,23,3,False,Pop,0.71,1.0,True
+7917112,MC Hawer és Tekknő,1235,7,3,False,Pop,0.88,0.9,True
+320209,Pa-Dö-Dö,678,62,3,False,Pop,0.81,0.95,True
+248852,Back II Black,1095,21,3,False,Pop,0.64,1.0,True
+5789060,Gypo Circus,194,11,3,False,Pop,0.58,1.0,True
+14101163,Mollywood,139,16,3,False,Rap/Hip Hop,0.29,0.9,True
+92840822,Lacika,104,28,3,False,Rap/Hip Hop,0.65,0.95,True
+111042432,Ekhoe,1241,16,3,False,Rap/Hip Hop,0.29,0.85,True
+5109613,Jaber,249,51,3,False,Pop,0.15,1.0,True
+1062120,Young Fly,968,25,3,False,Pop,0.27,0.95,True
+160790702,Fonográf Ensemble,59,10,3,False,Klasszikus,0.73,1.0,True
+4428273,Presser Gabor,1166,9,3,False,Pop,0.5,1.0,True
+8689,Pokolgép,9040,21,3,False,Rock,0.73,0.85,True
+9280404,Leander Kills,6717,46,3,False,Rock,0.65,0.65,True
+12294910,Road,4852,27,3,False,Rock,0.73,0.6,True
+13912699,Mudfield,1151,26,3,False,Metal,0.62,1.0,True
+1515279,Depresszió,14618,22,3,False,Rock,0.78,0.45,True
+2419,Junkies,5253,29,3,False,Alternatív,0.62,0.95,True
+194228,Klári Katona,236,11,3,False,Pop,0.75,1.0,True
+129603,Zsuzsa Koncz,1663,35,3,False,Klasszikus,0.85,1.0,True
+211332,Pandora's Box,774,33,3,False,Rock,0.12,0.0,False
+10711,Bródy János,7841,30,3,False,Pop,0.96,1.0,True
